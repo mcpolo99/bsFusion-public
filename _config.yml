@@ -1,10 +1,52 @@
 # GitHub Pages (built from main, the published branch): https://bsfusion.docs.polosab.com
 title: bsFusion
-description: Support, terms and conditions, and changelog for bsFusion, an Autodesk Fusion add-in for Biesse XNC controllers. For business customers only.
+name: polosab.com
+description: Your Biesse machine inside Autodesk Fusion. Support, terms and conditions and changelog for bsFusion. For business customers only.
 url: https://bsfusion.docs.polosab.com
+repository: mcpolo99/bsFusion-public
+
+remote_theme: mmistakes/minimal-mistakes@4.26.2
+minimal_mistakes_skin: contrast
+search: true
+search_full_content: true
+breadcrumbs: false
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+# Each page's title comes from its first heading, shown once by the theme.
+titles_from_headings:
+  strip_title: true
+
+footer:
+  links:
+    - label: GitHub
+      icon: fab fa-fw fa-github
+      url: https://github.com/mcpolo99/bsFusion-public
+    - label: support@polosab.com
+      icon: fas fa-fw fa-envelope
+      url: mailto:support@polosab.com
+
+# The repository readme is for GitHub only; the site's home is index.md.
+exclude:
+  - README.md
+
+# GitHub Pages leaves CONTRIBUTING.md out by default; the issue rules are a page of the site.
+include:
+  - CONTRIBUTING.md
 
 # The terms keep one source (DISCLAIMER.md) and one stable address, linked from the App Store listing and the add-in.
 defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      author_profile: false
+      share: false
+      read_time: false
+      toc: true
+      toc_sticky: true
   - scope:
       path: DISCLAIMER.md
     values:
@@ -21,7 +63,3 @@ defaults:
       path: SECURITY.md
     values:
       permalink: /security/
-
-# GitHub Pages leaves CONTRIBUTING.md out by default; the issue rules are a page of the site.
-include:
-  - CONTRIBUTING.md
