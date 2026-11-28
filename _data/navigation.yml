@@ -1,0 +1,11 @@
+main:
+  - title: Features
+    url: /#features
+  - title: Support
+    url: /support/
+  - title: Changelog
+    url: /changelog/
+  - title: Issue rules
+    url: /issue-rules/
+  - title: Terms
+    url: /terms/
