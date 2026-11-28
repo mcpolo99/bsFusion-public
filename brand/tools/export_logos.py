@@ -34,6 +34,13 @@ class OutlinedText:
         self.cmap = self.font.getBestCmap()
         self.units = self.font["head"].unitsPerEm
 
+    def width(self, runs, size, letter_spacing):
+        """The set width of runs: what centering them needs."""
+        scale = size / self.units
+        characters = "".join(text for text, _ in runs)
+        advances = sum(self.glyphs[self.cmap[ord(char)]].width * scale for char in characters)
+        return advances + letter_spacing * (len(characters) - 1)
+
     def path(self, runs, x, baseline, size, letter_spacing):
         """runs: (text, fill) pairs set one after another; returns SVG <path> elements."""
         scale = size / self.units
@@ -52,6 +59,27 @@ def logo(text, machine, name_color, publisher_color):
     wordmark = text.path([("bs", name_color), ("Fusion", concept.ORANGE)], 84, 44, 40, 0.5)
     publisher = text.path([("BY POLOS <AB/>", publisher_color)], 86, 66, 13, 1.5)
     return concept.svg(f'<g transform="translate(4 6)">{machine}</g>\n{wordmark}\n{publisher}', "0 0 320 76", 320, 76)
+
+
+STACKED_SIZE = 256  # the stacked logo's square: the machine above, the name and the publisher under it
+STACKED_PNG_SIZES = (512, 1024)
+
+
+def centered(text, runs, baseline, size, letter_spacing):
+    left = (STACKED_SIZE - text.width(runs, size, letter_spacing)) / 2
+    return text.path(runs, left, baseline, size, letter_spacing)
+
+
+def stacked_logo(text, background, name_color, publisher_color):
+    """The machine with the name under it, for the App Store bundle page; background None: transparent."""
+    machine = concept.machine_color().split("\n", 1)[1]  # the machine without its own tile
+    if not background:  # on a light page its white frame is drawn in the name's ink, or it vanishes
+        machine = machine.replace(concept.WHITE, name_color)
+    tile = f'<rect width="{STACKED_SIZE}" height="{STACKED_SIZE}" rx="40" fill="{background}"/>' if background else ""
+    name = centered(text, [("bs", name_color), ("Fusion", concept.ORANGE)], 206, 50, 0.5)
+    publisher = centered(text, [("BY POLOS <AB/>", publisher_color)], 236, 15, 1.5)
+    body = f'{tile}\n<g transform="translate(48 8) scale(2.5)">{machine}</g>\n{name}\n{publisher}'
+    return concept.svg(body, f"0 0 {STACKED_SIZE} {STACKED_SIZE}", STACKED_SIZE, STACKED_SIZE)
 
 
 def png_bytes(svg_markup, width):
@@ -74,6 +102,8 @@ def main(font_file, out_dir):
         "logo-dark.svg": logo(text, concept.machine_color(), concept.WHITE, "#b0b0b0"),
         "logo-lineart-light.svg": logo(text, machine_on_light, concept.INK, "#6b6b6b"),
         "logo-lineart-dark.svg": logo(text, machine_on_dark, concept.WHITE, "#b0b0b0"),
+        "logo-stacked.svg": stacked_logo(text, concept.SLATE, concept.WHITE, "#b0b0b0"),
+        "logo-stacked-light.svg": stacked_logo(text, None, concept.INK, "#6b6b6b"),
         "icon.svg": concept.VARIANTS["h1-color-icon"],
         "icon-lineart.svg": concept.VARIANTS["h2-lineart-icon"],
         "favicon.svg": concept.VARIANTS["h3-favicon"],
@@ -87,6 +117,9 @@ def main(font_file, out_dir):
     write_png(svgs["favicon.svg"], APPLE_TOUCH_ICON, out / "apple-touch-icon.png")
     for size in FAVICON_SIZES:
         write_png(svgs["favicon.svg"], size, out / f"favicon-{size}.png")
+    for name in ("logo-stacked", "logo-stacked-light"):
+        for size in STACKED_PNG_SIZES:
+            write_png(svgs[f"{name}.svg"], size, out / f"{name}-{size}.png")
     for name in ("logo-light", "logo-dark", "logo-lineart-light", "logo-lineart-dark"):
         write_png(svgs[f"{name}.svg"], 640, out / f"{name}@2x.png")
 
