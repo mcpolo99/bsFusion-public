@@ -1,5 +1,7 @@
 # Disclaimer and trademark notice
 
+**Acceptance.** By buying, downloading, installing or using bsFusion, the purchaser and every user agree to these terms and conditions. If you do not agree, do not buy, download, install or use bsFusion.
+
 **Independence.** bsFusion is developed and sold by polosab.com, an independent publisher. bsFusion is not a product of Biesse S.p.A. or any company of the Biesse Group, and is not affiliated with, authorized, endorsed, sponsored, certified or supported by them. It is also not a product of Autodesk, Inc., and is not endorsed by Autodesk beyond its listing on the Autodesk App Store.
 
 **Trademarks.** Biesse, bSolid, bSuite, XNC, Rover and other Biesse product names are trademarks or registered trademarks of Biesse S.p.A. or its affiliates. Autodesk and Fusion are registered trademarks or trademarks of Autodesk, Inc. All other names are the property of their respective owners. These names are used only to identify the products bsFusion works with (nominative use). No logos of these companies are used.
