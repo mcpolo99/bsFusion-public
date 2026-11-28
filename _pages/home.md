@@ -61,4 +61,4 @@ Press **F1** in any bsFusion view to open its help page.
 
 ## Independent
 
-bsFusion is an independent product by polosab.com. It is not affiliated with, endorsed or supported by Biesse or Autodesk. See the [terms](/terms/).
+bsFusion is an independent product by Polos AB (polosab.com). It is not affiliated with, endorsed or supported by Biesse or Autodesk. See the [terms](/terms/) and the [privacy policy](/privacy/).
