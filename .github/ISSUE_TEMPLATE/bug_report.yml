@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Read [CONTRIBUTING.md](https://github.com/mcpolo99/bsFusion-public/blob/main/CONTRIBUTING.md) first. Issues that do not follow this template, or that carry an archive or backup, are closed automatically.
+        Read the [issue rules](https://bsfusion.docs.polosab.com/issue-rules/) first. Issues that do not follow this template, or that carry an archive or backup, are closed automatically.
         **This repository is public.** Never post machine backups, serials, customer or company data.
   - type: checkboxes
     id: rules

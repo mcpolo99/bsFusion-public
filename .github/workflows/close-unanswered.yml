@@ -1,0 +1,29 @@
+# Once a week: closes an issue labeled waiting-for-reply whose author has not answered a maintainer's question in
+# 14 days (docs/CONTRIBUTING.md, "Closed by a maintainer"). Any later comment on the issue removes the label.
+name: Close unanswered issues
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          only-labels: waiting-for-reply
+          days-before-stale: 14
+          days-before-close: 0
+          days-before-pr-stale: -1
+          days-before-pr-close: -1
+          stale-issue-label: waiting-for-reply
+          remove-stale-when-updated: true
+          close-issue-reason: not_planned
+          close-issue-message: >-
+            Closed: no answer to the question above within 14 days. Open a new issue from a template when you have the
+            answer (https://bsfusion.docs.polosab.com/issue-rules/).

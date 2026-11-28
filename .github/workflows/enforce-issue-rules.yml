@@ -1,10 +1,14 @@
-# Closes and locks a new issue that was not made from a template, lost a template heading, or carries an archive
-# or backup. The rules are docs/CONTRIBUTING.md's "Closed automatically" list. The repository owner is exempt.
+# Closes and locks an issue that was not made from a template, lost a template heading, or carries an archive or
+# backup. The rules are docs/CONTRIBUTING.md's "Closed automatically" list. The repository owner is exempt.
+# A new issue is checked when it is opened; once a week every open issue is checked again (it may have been edited).
 name: Enforce issue rules
 
 on:
   issues:
     types: [opened]
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
 
 permissions:
   issues: write
@@ -22,36 +26,47 @@ jobs:
               'template:feature': ['Rules', 'Discussion', 'Problem', 'Proposed solution'],
             };
             const ARCHIVE_ATTACHMENT = /\.(zip|7z|rar|tar|gz|bak|bbak)\b/i;
-            const RULES_URL = `https://github.com/${context.repo.owner}/${context.repo.repo}/blob/main/CONTRIBUTING.md`;
+            const RULES_URL = 'https://bsfusion.docs.polosab.com/issue-rules/';
 
-            const issue = context.payload.issue;
-            if (issue.user.login === context.repo.owner) return;
-
-            const body = issue.body || '';
-            const labels = issue.labels.map(label => label.name);
-            const template = Object.keys(TEMPLATE_HEADINGS).find(label => labels.includes(label));
-            const reasons = [];
-            if (!template) {
-              reasons.push('It was not made from a template.');
-            } else {
-              const missing = TEMPLATE_HEADINGS[template].filter(heading => !body.includes(`### ${heading}`));
-              if (missing.length) reasons.push(`Template headings are missing: ${missing.join(', ')}.`);
+            function brokenRules(issue) {
+              const body = issue.body || '';
+              const labels = issue.labels.map(label => (typeof label === 'string' ? label : label.name));
+              const template = Object.keys(TEMPLATE_HEADINGS).find(label => labels.includes(label));
+              const reasons = [];
+              if (!template) {
+                reasons.push('It was not made from a template.');
+              } else {
+                const missing = TEMPLATE_HEADINGS[template].filter(heading => !body.includes(`### ${heading}`));
+                if (missing.length) reasons.push(`Template headings are missing: ${missing.join(', ')}.`);
+              }
+              if (ARCHIVE_ATTACHMENT.test(body)) {
+                reasons.push('It carries an archive or backup. Send such files to support@polosab.com, never here.');
+              }
+              return reasons;
             }
-            if (ARCHIVE_ATTACHMENT.test(body)) {
-              reasons.push('It carries an archive or backup. Send such files to support@polosab.com, never here.');
-            }
-            if (!reasons.length) return;
 
-            const issueRef = { ...context.repo, issue_number: issue.number };
-            await github.rest.issues.createComment({
-              ...issueRef,
-              body: [
-                'This issue was closed automatically:',
-                ...reasons.map(reason => `- ${reason}`),
-                '',
-                `Read the [issue rules](${RULES_URL}), then open a new issue from a template.`,
-              ].join('\n'),
-            });
-            await github.rest.issues.addLabels({ ...issueRef, labels: ['invalid'] });
-            await github.rest.issues.update({ ...issueRef, state: 'closed', state_reason: 'not_planned' });
-            await github.rest.issues.lock({ ...issueRef, lock_reason: 'resolved' });
+            async function closeForBrokenRules(issue) {
+              if (issue.pull_request || issue.user.login === context.repo.owner) return;
+              const reasons = brokenRules(issue);
+              if (!reasons.length) return;
+              const issueRef = { ...context.repo, issue_number: issue.number };
+              await github.rest.issues.createComment({
+                ...issueRef,
+                body: [
+                  'This issue was closed automatically:',
+                  ...reasons.map(reason => `- ${reason}`),
+                  '',
+                  `Read the [issue rules](${RULES_URL}), then open a new issue from a template.`,
+                ].join('\n'),
+              });
+              await github.rest.issues.addLabels({ ...issueRef, labels: ['invalid'] });
+              await github.rest.issues.update({ ...issueRef, state: 'closed', state_reason: 'not_planned' });
+              await github.rest.issues.lock({ ...issueRef, lock_reason: 'resolved' });
+            }
+
+            if (context.eventName === 'issues') {
+              await closeForBrokenRules(context.payload.issue);
+              return;
+            }
+            const openIssues = await github.paginate(github.rest.issues.listForRepo, { ...context.repo, state: 'open', per_page: 100 });
+            for (const issue of openIssues) await closeForBrokenRules(issue);

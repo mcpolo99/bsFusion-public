@@ -4,13 +4,14 @@ Issues are for **reproducible bugs** and **agreed features** only. Everything el
 
 ## Closed automatically
 
-An issue is closed and locked, without review, when it:
+An issue is closed without review, when it is opened and again in a weekly check of all open issues, when it:
 
 1. Was not made from a template (bug report or feature request).
-2. Has a template heading removed or renamed.
+2. Has a template heading removed or renamed, also by a later edit.
 3. Has an archive or backup attached (`.zip`, `.7z`, `.rar`, `.tar`, `.gz`, `.bak`, `.bbak`).
+4. Was waiting for the author's answer to a maintainer's question (label `waiting-for-reply`) for 14 days without one.
 
-Fix it and open a new issue. Closed issues are not reopened.
+Issues closed for 1 to 3 are also locked. Fix it and open a new issue. Closed issues are not reopened.
 
 ## Closed by a maintainer
 
@@ -20,7 +21,6 @@ Fix it and open a new issue. Closed issues are not reopened.
 - A duplicate. Search open **and** closed issues first.
 - A bug in Biesse software, Autodesk Fusion or the machine itself. bsFusion support cannot fix those (see [DISCLAIMER.md](DISCLAIMER.md)).
 - A bug on an old bsFusion version. Update, then check again.
-- No answer to a maintainer's question within 14 days.
 
 ## A good bug report
 
