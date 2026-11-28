@@ -47,6 +47,7 @@ exclude:
   - README.md
   - brand/README.md
   - brand/tools
+  - brand/addin-icons/preview.html
 
 # The site's own pages live in _pages; the repository documents in docs. GitHub Pages leaves CONTRIBUTING.md
 # out by default; the issue rules are a page of the site.
