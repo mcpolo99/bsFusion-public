@@ -1,0 +1,23 @@
+# GitHub Pages (built from main, the published branch): https://bsfusion.docs.polosab.com
+title: bsFusion
+description: Support, terms and conditions, and changelog for bsFusion, an Autodesk Fusion add-in for Biesse XNC controllers. For business customers only.
+url: https://bsfusion.docs.polosab.com
+
+# The terms keep one source (DISCLAIMER.md) and one stable address, linked from the App Store listing and the add-in.
+defaults:
+  - scope:
+      path: DISCLAIMER.md
+    values:
+      permalink: /terms/
+  - scope:
+      path: CHANGELOG.md
+    values:
+      permalink: /changelog/
+  - scope:
+      path: CONTRIBUTING.md
+    values:
+      permalink: /issue-rules/
+  - scope:
+      path: SECURITY.md
+    values:
+      permalink: /security/

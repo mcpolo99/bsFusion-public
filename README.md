@@ -6,10 +6,10 @@ The public support home of **bsFusion**, an Autodesk Fusion add-in by polosab.co
 
 | Need | Where |
 |---|---|
-| A question, how to do something | [Discussions > Q&A](../../discussions/categories/q-a) |
-| An idea or a wish | [Discussions > Ideas](../../discussions/categories/ideas) |
-| A bug you can reproduce | [Issues > New issue](../../issues/new/choose), using the bug template |
-| A confirmed, well-defined feature | [Issues > New issue](../../issues/new/choose), using the feature template, after it was discussed in Ideas |
+| A question, how to do something | [Discussions > Q&A](https://github.com/mcpolo99/bsFusion-public/discussions/categories/q-a) |
+| An idea or a wish | [Discussions > Ideas](https://github.com/mcpolo99/bsFusion-public/discussions/categories/ideas) |
+| A bug you can reproduce | [Issues > New issue](https://github.com/mcpolo99/bsFusion-public/issues/new/choose), using the bug template |
+| A confirmed, well-defined feature | [Issues > New issue](https://github.com/mcpolo99/bsFusion-public/issues/new/choose), using the feature template, after it was discussed in Ideas |
 | Anything with private data (machine backups, serials, company data) | support@polosab.com, never here |
 | A security problem | [SECURITY.md](SECURITY.md), never a public issue |
 

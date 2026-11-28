@@ -1,6 +1,6 @@
 # Issue rules
 
-Issues are for **reproducible bugs** and **agreed features** only. Everything else goes to [Discussions](../../discussions).
+Issues are for **reproducible bugs** and **agreed features** only. Everything else goes to [Discussions](https://github.com/mcpolo99/bsFusion-public/discussions).
 
 ## Closed automatically
 
