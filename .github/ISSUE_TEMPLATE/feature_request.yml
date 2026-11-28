@@ -1,0 +1,47 @@
+name: Feature request
+description: A feature that was discussed and agreed in Discussions > Ideas.
+title: "feature: "
+labels: ["enhancement", "needs-triage", "template:feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [CONTRIBUTING.md](https://github.com/mcpolo99/bsFusion-public/blob/main/CONTRIBUTING.md) first. Feature requests without a prior discussion in Ideas are closed.
+        **This repository is public.** Never post machine backups, serials, customer or company data.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I searched open and closed issues, and this is not a duplicate.
+          required: true
+        - label: This request has no machine backups, serials, customer or company data.
+          required: true
+  - type: input
+    id: discussion
+    attributes:
+      label: Discussion
+      description: Link to the discussion in Ideas where this was agreed.
+      placeholder: "https://github.com/mcpolo99/bsFusion-public/discussions/..."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What you cannot do today, and why it matters in your work.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What bsFusion should do. One feature per issue.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Current workaround
+    validations:
+      required: false

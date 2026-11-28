@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or how-to
+    url: https://github.com/mcpolo99/bsFusion-public/discussions/categories/q-a
+    about: Ask in Discussions > Q&A. Questions opened as issues are closed.
+  - name: Idea or wish
+    url: https://github.com/mcpolo99/bsFusion-public/discussions/categories/ideas
+    about: Discuss it in Discussions > Ideas first. Only an agreed idea becomes a feature request.
+  - name: Private data or security problem
+    url: mailto:support@polosab.com
+    about: Machine backups, serials, company data and security problems go by email, never into a public issue.

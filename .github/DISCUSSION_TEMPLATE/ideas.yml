@@ -1,0 +1,21 @@
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem first, the solution second. An agreed idea becomes a feature request issue.
+        **This forum is public.** Never post machine backups, serials, customer or company data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What you cannot do today, and why it matters in your work.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+    validations:
+      required: true

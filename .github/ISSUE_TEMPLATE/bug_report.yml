@@ -1,0 +1,103 @@
+name: Bug report
+description: A reproducible problem in bsFusion. One problem per issue.
+title: "bug: "
+labels: ["bug", "needs-triage", "template:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [CONTRIBUTING.md](https://github.com/mcpolo99/bsFusion-public/blob/main/CONTRIBUTING.md) first. Issues that do not follow this template, or that carry an archive or backup, are closed automatically.
+        **This repository is public.** Never post machine backups, serials, customer or company data.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I searched open and closed issues, and this is not a duplicate.
+          required: true
+        - label: I use the latest bsFusion version.
+          required: true
+        - label: This issue has no machine backups, serials, customer or company data.
+          required: true
+        - label: The problem is in bsFusion, not in Biesse software, Autodesk Fusion or the machine.
+          required: true
+  - type: input
+    id: bsfusion-version
+    attributes:
+      label: bsFusion version
+      description: From the bsFusion About view.
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: fusion-version
+    attributes:
+      label: Fusion version
+      description: From Fusion's Help > About.
+      placeholder: "2.0.21000"
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Machine import
+        - Machine tooling
+        - Worktable
+        - Simulate
+        - Post processing
+        - Settings
+        - Install or start-up
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: controller
+    attributes:
+      label: Controller software on this PC
+      options:
+        - Not installed
+        - Installed, not running
+        - Installed and running
+        - Don't know
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: From a fresh start of Fusion. Numbered, one action per step.
+      placeholder: |
+        1. Start Fusion, open the Manufacture workspace
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Error messages word for word. Cropped screenshots are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines
+      description: Only the lines around the error, from %APPDATA%\bsFusion\logs. Remove names and paths that identify your company.
+      render: text
+    validations:
+      required: false

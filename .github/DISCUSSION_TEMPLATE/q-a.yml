@@ -1,0 +1,21 @@
+title: "Q: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This forum is public.** Never post machine backups, serials, customer or company data. For those, email support@polosab.com.
+  - type: input
+    id: bsfusion-version
+    attributes:
+      label: bsFusion version
+      description: From the bsFusion About view.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What you want to do, and what you tried.
+    validations:
+      required: true
