@@ -6,6 +6,14 @@
 
 **Vendor software.** bsFusion does not include, distribute or modify any Biesse software. Features that work with a Biesse controller or bSolid/bSuite use the vendor software already installed and licensed on the same computer. Where it is not installed, those features are disabled. The user is responsible for holding a valid license for that vendor software and for using it within its license terms.
 
-**Machine safety.** Programs, simulations and machine data produced with bsFusion must be checked by a qualified operator before they run on a machine. bsFusion is provided under the Autodesk App Store end-user license agreement, and the limits of liability stated there apply. polosab.com is not liable for damage to machines, tools, workpieces or persons resulting from programs run without that check.
+**Machine safety.** Programs, simulations and machine data produced with bsFusion must be checked by a qualified operator before they run on a machine. Running them is the user's decision and responsibility.
+
+**As is.** bsFusion is provided "as is" and "as available", without any warranty of any kind, express or implied, including fitness for a particular purpose, accuracy of its output, or uninterrupted or error-free operation. bsFusion is provided under the Autodesk App Store end-user license agreement, and these terms add to it.
+
+**No liability.** To the fullest extent permitted by applicable law, polosab.com accepts no liability for any loss or damage of any kind caused by or connected with the use of bsFusion, or the inability to use it. This includes damage to machines, tools, workpieces, data or property, injury to any person, production downtime, lost profit and indirect or consequential loss.
+
+**No refunds.** Purchases and subscriptions are not refunded, to the extent permitted by applicable law. By starting the download, the buyer agrees that delivery of the digital content begins at once.
+
+**Updates.** Updates are provided only while a valid subscription is active. A purchase or an expired subscription gives no right to later versions, updates or support.
 
 **Support.** Support for bsFusion comes from polosab.com only: this repository, or support@polosab.com. Do not contact Biesse or Autodesk about bsFusion.
