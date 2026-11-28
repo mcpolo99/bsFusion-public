@@ -28,15 +28,17 @@ footer:
       icon: fas fa-fw fa-envelope
       url: mailto:support@polosab.com
 
-# The repository readme is for GitHub only; the site's home is index.md.
+# The repository readme is for GitHub only; the site's home is _pages/home.md.
 exclude:
   - README.md
 
-# GitHub Pages leaves CONTRIBUTING.md out by default; the issue rules are a page of the site.
+# The site's own pages live in _pages; the repository documents in docs. GitHub Pages leaves CONTRIBUTING.md
+# out by default; the issue rules are a page of the site.
 include:
+  - _pages
   - CONTRIBUTING.md
 
-# The terms keep one source (DISCLAIMER.md) and one stable address, linked from the App Store listing and the add-in.
+# The terms keep one source (docs/DISCLAIMER.md) and one stable address, linked from the App Store listing and the add-in.
 defaults:
   - scope:
       path: ""
@@ -48,18 +50,18 @@ defaults:
       toc: true
       toc_sticky: true
   - scope:
-      path: DISCLAIMER.md
+      path: docs/DISCLAIMER.md
     values:
       permalink: /terms/
   - scope:
-      path: CHANGELOG.md
+      path: docs/CHANGELOG.md
     values:
       permalink: /changelog/
   - scope:
-      path: CONTRIBUTING.md
+      path: docs/CONTRIBUTING.md
     values:
       permalink: /issue-rules/
   - scope:
-      path: SECURITY.md
+      path: docs/SECURITY.md
     values:
       permalink: /security/

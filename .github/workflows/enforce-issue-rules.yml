@@ -1,5 +1,5 @@
 # Closes and locks a new issue that was not made from a template, lost a template heading, or carries an archive
-# or backup. The rules are CONTRIBUTING.md's "Closed automatically" list. The repository owner is exempt.
+# or backup. The rules are docs/CONTRIBUTING.md's "Closed automatically" list. The repository owner is exempt.
 name: Enforce issue rules
 
 on:
