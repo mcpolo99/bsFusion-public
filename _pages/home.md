@@ -37,9 +37,13 @@ features_program:
 
 <h2 id="features">Features</h2>
 
+<p>bsFusion is in development; its features and how they work may change. <a href="/features/">See all features</a>.</p>
+
 {% include feature_row id="features_import" %}
 
 {% include feature_row id="features_program" %}
+
+<p><a class="btn btn--primary" href="/features/">All features</a></p>
 
 ## How it works
 

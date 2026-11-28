@@ -1,6 +1,6 @@
 main:
   - title: Features
-    url: /#features
+    url: /features/
   - title: Support
     url: /support/
   - title: Changelog
