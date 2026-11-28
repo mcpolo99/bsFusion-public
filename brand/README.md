@@ -5,6 +5,7 @@ The bsFusion logo set: the isometric machine, the name in Nunito 900, published 
 | File | Use |
 |---|---|
 | `logo-light.svg`, `logo-dark.svg` (+ `@2x.png`) | Product logo on light or dark backgrounds: site, About view, App Store listing |
+| `logo-stacked.svg` (+ `-512.png`, `-1024.png`), `logo-stacked-light.svg` (+ PNGs) | The machine with the name under it, square: the App Store bundle page (slate tile) and light pages (transparent) |
 | `logo-lineart-light.svg`, `logo-lineart-dark.svg` (+ `@2x.png`) | One-color logo: print, documents, Polos AB material |
 | `icon.svg`, `icon-<size>.png`, `app-store-icon-120.png` | App and add-in icon |
 | `icon-lineart.svg` | One-color icon |
