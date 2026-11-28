@@ -21,3 +21,7 @@ defaults:
       path: SECURITY.md
     values:
       permalink: /security/
+
+# GitHub Pages leaves CONTRIBUTING.md out by default; the issue rules are a page of the site.
+include:
+  - CONTRIBUTING.md
