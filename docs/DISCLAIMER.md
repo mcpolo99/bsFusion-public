@@ -4,6 +4,14 @@
 
 **Business customers only.** bsFusion is sold and licensed only to businesses, for use in the course of their trade or profession. It is not offered to consumers. By buying, the purchaser confirms that it buys on behalf of a business and that the person buying is authorized to accept these terms for it.
 
+**License.** bsFusion is licensed, not sold. A purchase or subscription gives the purchaser a non-exclusive, non-transferable right to use bsFusion for its own business, for the users and the period it paid for, bound to the Autodesk account it was bought with. All rights not expressly granted stay with polosab.com, including all copyright and other intellectual property in bsFusion, its post processor, its machine models and its documentation.
+
+**No redistribution.** It is not allowed to copy, share, publish, sell, resell, rent, lend, sublicense or otherwise distribute bsFusion or any part of it (its files, its post processor, its machine models), alone or bundled with anything else, or to make it available to anyone who has not bought their own license. Machine models made on request are licensed to the requesting customer only.
+
+**No tampering.** It is not allowed to reverse engineer, decompile, disassemble or modify bsFusion, except where mandatory law expressly permits it; to remove, bypass or disable its license or entitlement check, its encryption or any other protection; or to remove or change its copyright, trademark or terms notices.
+
+**Breach.** Any use against these terms, including piracy or redistribution, ends the license at once without refund. The user must then stop using bsFusion and delete all copies. polosab.com may take legal action and claim compensation for all damage and loss caused, and may report infringements to Autodesk and the authorities.
+
 **Independence.** bsFusion is developed and sold by polosab.com, an independent publisher. bsFusion is not a product of Biesse S.p.A. or any company of the Biesse Group, and is not affiliated with, authorized, endorsed, sponsored, certified or supported by them. It is also not a product of Autodesk, Inc., and is not endorsed by Autodesk beyond its listing on the Autodesk App Store.
 
 **Trademarks.** Biesse, bSolid, bSuite, XNC, Rover and other Biesse product names are trademarks or registered trademarks of Biesse S.p.A. or its affiliates. Autodesk and Fusion are registered trademarks or trademarks of Autodesk, Inc. All other names are the property of their respective owners. These names are used only to identify the products bsFusion works with (nominative use). No logos of these companies are used.
