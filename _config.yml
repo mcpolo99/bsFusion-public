@@ -15,9 +15,16 @@ plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
 
+# The documents are published as pages only, never also as raw .md files.
+optional_front_matter:
+  remove_originals: true
+
 # Each page's title comes from its first heading, shown once by the theme.
 titles_from_headings:
   strip_title: true
+
+atom_feed:
+  hide: true
 
 footer:
   links:
@@ -47,8 +54,6 @@ defaults:
       author_profile: false
       share: false
       read_time: false
-      toc: true
-      toc_sticky: true
   - scope:
       path: docs/DISCLAIMER.md
     values:
