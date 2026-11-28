@@ -4,15 +4,15 @@
 
 **Business customers only.** bsFusion is sold and licensed only to businesses, for use in the course of their trade or profession. It is not offered to consumers. By buying, the purchaser confirms that it buys on behalf of a business and that the person buying is authorized to accept these terms for it.
 
-**License.** bsFusion is licensed, not sold. A purchase or subscription gives the purchaser a non-exclusive, non-transferable right to use bsFusion for its own business, for the users and the period it paid for, bound to the Autodesk account it was bought with. All rights not expressly granted stay with polosab.com, including all copyright and other intellectual property in bsFusion, its post processor, its machine models and its documentation.
+**License.** bsFusion is licensed, not sold. A purchase or subscription gives the purchaser a non-exclusive, non-transferable right to use bsFusion for its own business, for the users and the period it paid for, bound to the Autodesk account it was bought with. All rights not expressly granted stay with Polos AB, including all copyright and other intellectual property in bsFusion, its post processor, its machine models and its documentation.
 
 **No redistribution.** It is not allowed to copy, share, publish, sell, resell, rent, lend, sublicense or otherwise distribute bsFusion or any part of it (its files, its post processor, its machine models), alone or bundled with anything else, or to make it available to anyone who has not bought their own license. Machine models made on request are licensed to the requesting customer only.
 
 **No tampering.** It is not allowed to reverse engineer, decompile, disassemble or modify bsFusion, except where mandatory law expressly permits it; to remove, bypass or disable its license or entitlement check, its encryption or any other protection; or to remove or change its copyright, trademark or terms notices.
 
-**Breach.** Any use against these terms, including piracy or redistribution, ends the license at once without refund. The user must then stop using bsFusion and delete all copies. polosab.com may take legal action and claim compensation for all damage and loss caused, and may report infringements to Autodesk and the authorities.
+**Breach.** Any use against these terms, including piracy or redistribution, ends the license at once without refund. The user must then stop using bsFusion and delete all copies. Polos AB may take legal action and claim compensation for all damage and loss caused, and may report infringements to Autodesk and the authorities.
 
-**Independence.** bsFusion is developed and sold by polosab.com, an independent publisher. bsFusion is not a product of Biesse S.p.A. or any company of the Biesse Group, and is not affiliated with, authorized, endorsed, sponsored, certified or supported by them. It is also not a product of Autodesk, Inc., and is not endorsed by Autodesk beyond its listing on the Autodesk App Store.
+**Independence.** bsFusion is developed and sold by Polos AB (organization number 559507-8485, Sandbacksgatan 2, 553 12 Jönköping, Sweden; polosab.com), an independent publisher. bsFusion is not a product of Biesse S.p.A. or any company of the Biesse Group, and is not affiliated with, authorized, endorsed, sponsored, certified or supported by them. It is also not a product of Autodesk, Inc., and is not endorsed by Autodesk beyond its listing on the Autodesk App Store.
 
 **Trademarks.** Biesse, bSolid, bSuite, XNC, Rover and other Biesse product names are trademarks or registered trademarks of Biesse S.p.A. or its affiliates. Autodesk and Fusion are registered trademarks or trademarks of Autodesk, Inc. All other names are the property of their respective owners. These names are used only to identify the products bsFusion works with (nominative use). No logos of these companies are used.
 
@@ -22,10 +22,10 @@
 
 **As is.** bsFusion is provided "as is" and "as available", without any warranty of any kind, express or implied, including fitness for a particular purpose, accuracy of its output, or uninterrupted or error-free operation. bsFusion is provided under the Autodesk App Store end-user license agreement, and these terms add to it.
 
-**No liability.** To the fullest extent permitted by applicable law, polosab.com accepts no liability for any loss or damage of any kind caused by or connected with the use of bsFusion, or the inability to use it. This includes damage to machines, tools, workpieces, data or property, injury to any person, production downtime, lost profit and indirect or consequential loss.
+**No liability.** To the fullest extent permitted by applicable law, Polos AB accepts no liability for any loss or damage of any kind caused by or connected with the use of bsFusion, or the inability to use it. This includes damage to machines, tools, workpieces, data or property, injury to any person, production downtime, lost profit and indirect or consequential loss.
 
 **No refunds.** Purchases and subscriptions are not refunded, to the extent permitted by applicable law. By starting the download, the buyer agrees that delivery of the digital content begins at once.
 
 **Updates.** Updates are provided only while a valid subscription is active. A purchase or an expired subscription gives no right to later versions, updates or support.
 
-**Support.** Support for bsFusion comes from polosab.com only: this repository, or support@polosab.com. Do not contact Biesse or Autodesk about bsFusion.
+**Support.** Support for bsFusion comes from Polos AB only: this repository, or support@polosab.com. Do not contact Biesse or Autodesk about bsFusion.

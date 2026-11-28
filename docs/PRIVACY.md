@@ -4,19 +4,19 @@ This policy explains what data the bsFusion add-in, its website (bsfusion.docs.p
 
 ## Who is responsible
 
-Polos AB (polosab.com), Sweden, is the data controller for the data described here. Contact: [support@polosab.com](mailto:support@polosab.com), with "Privacy" in the subject.
+Polos AB (organization number 559507-8485, Sandbacksgatan 2, 553 12 Jönköping, Sweden; polosab.com) is the data controller for the data described here. Contact: [support@polosab.com](mailto:support@polosab.com), with "Privacy" in the subject.
 
 ## The add-in
 
-**What stays on your computer.** bsFusion keeps its own data on the computer it runs on, in your user folder (`%APPDATA%\bsFusion`): its settings, its log files, the machines you import (from your machine backups) and their tool and machine data. bsFusion also writes into Autodesk Fusion's own local folders (its post processor library and its CAM machine folder) and into your machine controller's data on the same computer, when you ask it to. None of this is sent to polosab.com.
+**What stays on your computer.** bsFusion keeps its own data on the computer it runs on, in your user folder (`%APPDATA%\bsFusion`): its settings, its log files, the machines you import (from your machine backups) and their tool and machine data. bsFusion also writes into Autodesk Fusion's own local folders (its post processor library and its CAM machine folder) and into your machine controller's data on the same computer, when you ask it to. None of this is sent to Polos AB.
 
 **What is sent.** Once the license check is in use (see below), bsFusion sends one request when it starts: your Autodesk user ID (an internal ID from Fusion, not your name or email) and bsFusion's app ID, to the Autodesk App Store's entitlement service, to check that you have a valid license. The result is kept on your computer so bsFusion also works offline for a while. bsFusion sends nothing else: no usage statistics, no crash reports, no files, no machine data.
 
-**Fusion and Autodesk.** What you make in Fusion with bsFusion (setups, tool libraries, machines, documents) is stored by Fusion as Fusion stores all your work, under [Autodesk's privacy statement](https://www.autodesk.com/company/legal-notices-trademarks/privacy-statement). polosab.com has no access to it.
+**Fusion and Autodesk.** What you make in Fusion with bsFusion (setups, tool libraries, machines, documents) is stored by Fusion as Fusion stores all your work, under [Autodesk's privacy statement](https://www.autodesk.com/company/legal-notices-trademarks/privacy-statement). Polos AB has no access to it.
 
 ## Buying bsFusion
 
-bsFusion is sold through the Autodesk App Store. Autodesk and its payment provider (PayPal or BlueSnap) handle the purchase and the payment data under their own privacy statements. polosab.com receives from them what it needs to deliver and support the license: the buyer's name, email address, Autodesk account, the purchase or subscription and its payment status. polosab.com never receives card details.
+bsFusion is sold through the Autodesk App Store. Autodesk and its payment provider (PayPal or BlueSnap) handle the purchase and the payment data under their own privacy statements. Polos AB receives from them what it needs to deliver and support the license: the buyer's name, email address, Autodesk account, the purchase or subscription and its payment status. Polos AB never receives card details.
 
 This data is used to deliver the license, to keep the subscription status, to answer support requests, to keep accounts as the law requires (bookkeeping), and to act against misuse of the license (see the [terms](DISCLAIMER.md)).
 
@@ -33,11 +33,11 @@ The website sets no cookies and uses no analytics, advertising or tracking. If y
 
 ## Third parties
 
-polosab.com shares personal data only with the services named above (Autodesk, PayPal or BlueSnap, GitHub, jsDelivr, Microsoft), each for the purpose named, and with authorities where the law requires it. polosab.com does not sell personal data and does not use it for advertising. These services are bound by their own privacy statements, which protect the data at least as well as this policy.
+Polos AB shares personal data only with the services named above (Autodesk, PayPal or BlueSnap, GitHub, jsDelivr, Microsoft), each for the purpose named, and with authorities where the law requires it. Polos AB does not sell personal data and does not use it for advertising. These services are bound by their own privacy statements, which protect the data at least as well as this policy.
 
 ## Legal basis
 
-Under the GDPR, polosab.com processes the data above because it is needed to deliver the license and support you bought (contract), to keep accounts (legal obligation), and to protect the product against misuse and keep the website secure (legitimate interest).
+Under the GDPR, Polos AB processes the data above because it is needed to deliver the license and support you bought (contract), to keep accounts (legal obligation), and to protect the product against misuse and keep the website secure (legitimate interest).
 
 ## How long data is kept
 
@@ -50,10 +50,10 @@ Under the GDPR, polosab.com processes the data above because it is needed to del
 
 ## Your rights
 
-You can ask polosab.com for a copy of your personal data, have it corrected or deleted, restrict or object to its use, and get it in a portable form. Where data is used with your consent, you can withdraw that consent at any time. Write to [support@polosab.com](mailto:support@polosab.com) with "Privacy" in the subject; you get an answer within 30 days. Data needed for bookkeeping is kept as long as the law requires, even after a deletion request.
+You can ask Polos AB for a copy of your personal data, have it corrected or deleted, restrict or object to its use, and get it in a portable form. Where data is used with your consent, you can withdraw that consent at any time. Write to [support@polosab.com](mailto:support@polosab.com) with "Privacy" in the subject; you get an answer within 30 days. Data needed for bookkeeping is kept as long as the law requires, even after a deletion request.
 
 You can also complain to the Swedish data protection authority, [IMY (Integritetsskyddsmyndigheten)](https://www.imy.se).
 
 ## Changes
 
-polosab.com may update this policy. The current version is always at [bsfusion.docs.polosab.com/privacy](https://bsfusion.docs.polosab.com/privacy/). A change that affects how bsFusion handles your data is also announced in the [changelog](CHANGELOG.md).
+Polos AB may update this policy. The current version is always at [bsfusion.docs.polosab.com/privacy](https://bsfusion.docs.polosab.com/privacy/). A change that affects how bsFusion handles your data is also announced in the [changelog](CHANGELOG.md).
