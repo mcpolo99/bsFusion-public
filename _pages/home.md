@@ -51,6 +51,9 @@ features_program:
 
 Press **F1** in any bsFusion view to open its help page.
 
+**About the machine's 3D model:** bsFusion does not yet include a complete 3D model of your machine. A correct model of your machine can be requested from [support@polosab.com](mailto:support@polosab.com).
+{: .notice--info}
+
 ## Requirements
 
 - Autodesk Fusion on Windows (64-bit).

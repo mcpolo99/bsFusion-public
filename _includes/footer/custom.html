@@ -1,0 +1,31 @@
+<!-- The dark mode toggle in the navigation bar, next to search. The choice is kept per visitor. -->
+<script>
+  (function () {
+    var darkSkin = document.getElementById('dark-skin');
+    var searchToggle = document.querySelector('.greedy-nav .search__toggle');
+    if (!darkSkin || !searchToggle) return;
+
+    function darkIsShown() {
+      return darkSkin.media === 'all' ||
+        (darkSkin.media !== 'not all' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    }
+
+    var schemeToggle = document.createElement('button');
+    schemeToggle.type = 'button';
+    schemeToggle.className = 'color-scheme__toggle';
+    function showToggleState() {
+      var dark = darkIsShown();
+      schemeToggle.innerHTML = '<i class="fas fa-' + (dark ? 'sun' : 'moon') + '" aria-hidden="true"></i>';
+      schemeToggle.title = dark ? 'Light mode' : 'Dark mode';
+      schemeToggle.setAttribute('aria-label', schemeToggle.title);
+    }
+    schemeToggle.addEventListener('click', function () {
+      var chosenScheme = darkIsShown() ? 'light' : 'dark';
+      darkSkin.media = chosenScheme === 'dark' ? 'all' : 'not all';
+      try { localStorage.setItem('color-scheme', chosenScheme); } catch (storageBlocked) {}
+      showToggleState();
+    });
+    showToggleState();
+    searchToggle.parentNode.insertBefore(schemeToggle, searchToggle);
+  })();
+</script>
