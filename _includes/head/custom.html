@@ -1,0 +1,23 @@
+<!-- Dark mode: the dark skin follows the system's color scheme, unless the visitor picked one with the toggle
+     (_includes/footer/custom.html). Set before the page draws, so it never flashes light. -->
+<link rel="stylesheet" id="dark-skin" href="{{ '/assets/css/main-dark.css' | relative_url }}" media="(prefers-color-scheme: dark)">
+<script>
+  (function () {
+    var chosenScheme = null;
+    try { chosenScheme = localStorage.getItem('color-scheme'); } catch (storageBlocked) {}
+    if (chosenScheme === 'dark') document.getElementById('dark-skin').media = 'all';
+    if (chosenScheme === 'light') document.getElementById('dark-skin').media = 'not all';
+  })();
+</script>
+<style>
+  /* Looks like the theme's search button, without its search behavior. */
+  .color-scheme__toggle {
+    margin: 0 0.5rem 0 1rem;
+    padding: 0 0.5rem;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font-size: 1.1em;
+  }
+</style>
