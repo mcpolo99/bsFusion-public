@@ -1,6 +1,8 @@
-# Disclaimer and trademark notice
+# Terms and conditions, disclaimer and trademark notice
 
 **Acceptance.** By buying, downloading, installing or using bsFusion, the purchaser and every user agree to these terms and conditions. If you do not agree, do not buy, download, install or use bsFusion.
+
+**Business customers only.** bsFusion is sold and licensed only to businesses, for use in the course of their trade or profession. It is not offered to consumers. By buying, the purchaser confirms that it buys on behalf of a business and that the person buying is authorized to accept these terms for it.
 
 **Independence.** bsFusion is developed and sold by polosab.com, an independent publisher. bsFusion is not a product of Biesse S.p.A. or any company of the Biesse Group, and is not affiliated with, authorized, endorsed, sponsored, certified or supported by them. It is also not a product of Autodesk, Inc., and is not endorsed by Autodesk beyond its listing on the Autodesk App Store.
 

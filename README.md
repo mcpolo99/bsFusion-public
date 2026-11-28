@@ -1,5 +1,7 @@
 # bsFusion - support
 
+> **Terms and conditions:** bsFusion is for business customers only and is provided as is, without warranty or liability, with no refunds. By buying, downloading, installing or using it you agree to the full [terms and conditions](DISCLAIMER.md). Read them before you buy.
+
 The public support home of **bsFusion**, an Autodesk Fusion add-in by polosab.com that works with Biesse XNC controllers. This repository holds no source code. It is here for:
 
 | Need | Where |
