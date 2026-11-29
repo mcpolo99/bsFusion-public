@@ -7,7 +7,5 @@ main:
     url: /changelog/
   - title: Issue rules
     url: /issue-rules/
-  - title: Terms
-    url: /terms/
-  - title: Privacy
-    url: /privacy/
+  - title: Legal
+    url: /legal/
