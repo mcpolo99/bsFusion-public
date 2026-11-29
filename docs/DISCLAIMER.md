@@ -20,14 +20,24 @@
 
 **Machine safety.** Programs, simulations and machine data produced with bsFusion must be checked by a qualified operator before they run on a machine. Running them is the user's decision and responsibility.
 
+**Not a safety device.** bsFusion assists with programming and simulation. It is not a safety system and must not be relied on for safety. The machine's own safety systems, guards and procedures, and the qualified operator, govern the safe operation of the machine. A simulation or collision check in bsFusion does not guarantee that a program is safe.
+
+**Your responsibility.** The user is responsible for deciding whether bsFusion is suitable for its machine, its work and its needs, and for satisfying itself that it works for its purpose, before relying on it; for checking everything it produces; and for the safe setup and operation of the machine.
+
 **As is.** bsFusion is provided "as is" and "as available", without any warranty of any kind, express or implied, including fitness for a particular purpose, accuracy of its output, or uninterrupted or error-free operation. bsFusion is provided under the Autodesk App Store end-user license agreement, and these terms add to it.
 
-**No liability.** To the fullest extent permitted by applicable law, Polos AB accepts no liability for any loss or damage of any kind caused by or connected with the use of bsFusion, or the inability to use it. This includes damage to machines, tools, workpieces, data or property, injury to any person, production downtime, lost profit and indirect or consequential loss.
+**No liability.** To the fullest extent permitted by applicable law, Polos AB accepts no liability for any loss or damage of any kind caused by or connected with the use of bsFusion, the inability to use it, or anything it produces - that responsibility is the user's. This includes damage to machines, tools, workpieces, data or property, production downtime, lost profit, lost orders, and indirect or consequential loss. Nothing in these terms limits any liability that cannot be limited under applicable law, such as for personal injury, or for gross negligence or intent.
+
+**Limit of liability.** To the fullest extent permitted by applicable law, and except for liability that cannot be limited by law, Polos AB's total liability to the user in connection with bsFusion, however it arises, is limited to the amount the user paid for bsFusion for the then-current period.
+
+**Your indemnity.** The user will hold Polos AB harmless against any claim, loss or cost brought by a third party (including the user's staff, contractors and customers) arising from the user's use of bsFusion, or from any program, output or result made with it or run on a machine, except to the extent caused by Polos AB's own fault and not excludable by law.
 
 **No refunds.** Purchases and subscriptions are not refunded, to the extent permitted by applicable law. By starting the download, the buyer agrees that delivery of the digital content begins at once.
 
 **Updates.** Updates are provided only while a valid subscription is active. A purchase or an expired subscription gives no right to later versions, updates or support.
 
 **Changes.** bsFusion is being developed, and its features may change, be added or be removed. Polos AB may also update these terms and conditions from time to time; the current version is always the one at https://bsfusion.docs.polosab.com/terms/, and a change that affects you is also noted in the changelog. Continuing to use bsFusion after a change means you accept the updated terms.
+
+**Severability.** If any of these terms is found invalid or unenforceable, the rest stay in full force, and the invalid term is read down to what is enforceable, keeping its intent as far as the law allows.
 
 **Support.** Support for bsFusion comes from Polos AB only: this repository, or support@polosab.com. Do not contact Biesse or Autodesk about bsFusion.
