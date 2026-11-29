@@ -41,6 +41,8 @@ You shall not, and shall not permit any third party to:
 
 Any use outside the scope of the license granted is a material breach of this Agreement and an infringement of the Licensor's intellectual property rights.
 
+**Exceeding the license.** Using the Software beyond the scope of your license - for example by more users, on more devices, or for a longer period than your license covers - requires a license and payment for that additional use. Such use is also a breach of this Agreement, and the Licensor may charge you the applicable fee for it in addition to any other remedy.
+
 ## 5. Ownership and intellectual property
 
 The Software is licensed, not sold. The Licensor and its licensors retain all right, title and interest in and to the Software, including all intellectual property rights, copyrights, patents, trade secrets and trademarks. You acquire no ownership interest in the Software.
@@ -62,6 +64,14 @@ This Agreement takes effect when you first accept it or install the Software and
 The Licensor may terminate this Agreement and your license immediately if you breach any term and, where the breach is capable of cure, fail to cure it within 30 days of notice. You may terminate at any time by ceasing all use and uninstalling the Software.
 
 On termination: (a) all licenses granted end immediately; (b) you must stop using and uninstall the Software and destroy all copies in your possession or control; and (c) sections 4 (Restrictions), 5 (Ownership), 8 (Warranty disclaimer), 9 (Limitation of liability), 10 (Indemnification), 12 (Machine simulation, inputs and verification), 13 (Scope of responsibility and site safety), 14 (Export control), 15 (Confidentiality), 18 (Governing law) and 19 (General) survive. Termination does not entitle you to any refund except as required by applicable mandatory law.
+
+## 7a. Compliance, suspension and security
+
+**Compliance.** The Licensor may verify your compliance with this Agreement, including through the licensing and entitlement data associated with the Autodesk account the Software was obtained with. You will provide reasonable cooperation.
+
+**Suspension.** The Licensor may suspend your license or the operation of the Software, on reasonable notice where practicable, if it reasonably suspects a material breach of this Agreement, or where suspension is needed to address a security or safety issue or to protect the Software, the Licensor or other users. Suspension does not limit the Licensor's other rights, including termination.
+
+**Security response.** If the Licensor notifies you - including by a public announcement or release note - that you must stop using the Software, or must apply an Update or replacement, to address a security, safety or legal issue, you must comply promptly.
 
 ## 8. Warranty disclaimer
 
