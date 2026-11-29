@@ -22,9 +22,15 @@
 
 **Not a safety device.** bsFusion assists with programming and simulation. It is not a safety system and must not be relied on for safety. The machine's own safety systems, guards and procedures, and the qualified operator, govern the safe operation of the machine. A simulation or collision check in bsFusion does not guarantee that a program is safe.
 
+**The simulation engine is the vendor's.** bsFusion's simulation and collision checking run your program on the machine vendor's own simulation engine (for Biesse machines, the XNC controller's own interpreter), which is not developed or controlled by Polos AB. bsFusion displays its results; Polos AB does not warrant that engine or its collision results.
+
+**Verify in the vendor's own software.** Regardless of anything bsFusion's simulation shows - including a clearance or the absence of a collision - you must independently run and verify every program in the machine vendor's own software, and on the vendor's own simulation, before running it on a machine. If the vendor's software reports a problem, you must not run the program. Your verification in the vendor's own environment is the authoritative check; relying on bsFusion's simulation in its place is at your own risk and outside Polos AB's responsibility.
+
+**Your inputs and tool data.** bsFusion works only on the parameters, tooling, speeds, feeds, geometry and fixtures you supply or select, and does not originate, correct or validate them. All tool data (geometry, dimensions, holders, feeds, speeds) is yours to determine in line with the tool manufacturers' specifications. Any unsuitable input or tool data, and its consequences, are your responsibility.
+
 **Your responsibility.** The user is responsible for deciding whether bsFusion is suitable for its machine, its work and its needs, and for satisfying itself that it works for its purpose, before relying on it; for checking everything it produces; and for the safe setup and operation of the machine.
 
-**As is.** bsFusion is provided "as is" and "as available", without any warranty of any kind, express or implied, including fitness for a particular purpose, accuracy of its output, or uninterrupted or error-free operation. bsFusion is provided under the Autodesk App Store end-user license agreement, and these terms add to it.
+**As is.** bsFusion is provided "as is" and "as available", without any warranty of any kind, express or implied, including fitness for a particular purpose, accuracy of its output, or uninterrupted or error-free operation. The full license for bsFusion is the [end-user license agreement](/eula/), which you accept on first use and which, when accepted, replaces the Autodesk App Store standard end-user license agreement; these terms summarize and add to it.
 
 **No liability.** To the fullest extent permitted by applicable law, Polos AB accepts no liability for any loss or damage of any kind caused by or connected with the use of bsFusion, the inability to use it, or anything it produces - that responsibility is the user's. This includes damage to machines, tools, workpieces, data or property, production downtime, lost profit, lost orders, and indirect or consequential loss. Nothing in these terms limits any liability that cannot be limited under applicable law, such as for personal injury, or for gross negligence or intent.
 
