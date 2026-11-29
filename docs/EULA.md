@@ -94,6 +94,16 @@ Autodesk is not responsible for the Software, provides no warranty for it, and h
 
 You remain responsible for complying with the terms of any Autodesk software with which the Software interoperates, and for holding valid licenses to that Autodesk software.
 
+## 11a. Vendor and third-party software
+
+The Software works alongside software that is not part of it and that you license separately: **Autodesk Fusion**, from Autodesk; and the **Vendor Software** - the machine vendor's controller, simulation engine and related software (for Biesse machines, the XNC controller and bSolid / bSuite), from the machine vendor.
+
+Autodesk Fusion and the Vendor Software are each licensed to you by their own owner under that owner's own end-user license agreement and terms, which govern your use of them. You are responsible for holding valid licenses to Autodesk Fusion and to the Vendor Software, and for using each in accordance with its own license agreement and documentation. This Agreement grants you no right in, and transfers no license to, Autodesk Fusion or the Vendor Software; any such right comes only from their respective owners.
+
+The Licensor does not develop, control, warrant or support Autodesk Fusion or the Vendor Software, and is not responsible for them, for their output, or for any defect, error or damage originating in them. Any warranty, support or remedy for Autodesk Fusion or the Vendor Software is provided, if at all, by its own owner under its own terms. Your verification of programs in the Vendor Software's own environment (section 12) is itself governed by, and subject to, the Vendor Software's own license, including any restriction it places on use for safety-critical purposes; you are responsible for reading and complying with those terms.
+
+Before relying on the Software with any particular Autodesk or Vendor Software, you are responsible for independently evaluating the characteristics and terms of that other software, which the Licensor neither restates nor replaces.
+
 ## 12. Machine simulation, inputs and verification
 
 **The simulation engine is the vendor's.** The Software's machine simulation and collision checking run your program on the machine vendor's own simulation engine (for Biesse machines, the XNC controller's own interpreter and PLC), which is part of the Vendor Software and is not developed or controlled by the Licensor. The Software displays the results of that engine. The Licensor does not develop, control or warrant the vendor's simulation engine and does not guarantee the accuracy, completeness or reliability of its simulation or collision results. The Licensor is responsible only for correctly displaying the results the vendor's engine returns, and is not responsible for errors, omissions or defects originating in the Vendor Software.
@@ -121,6 +131,8 @@ Any error, omission or unsuitable value in the inputs or tool data you provide, 
 **Site safety and authorized personnel.** You are responsible for the safety of the operating environment, including access control and ensuring that only authorized, trained personnel operate or approach the machines, in accordance with the machine manufacturers' requirements and all applicable workplace health-and-safety laws. The Licensor has no control over, and accepts no responsibility for, the physical operating environment or the conduct of persons at your site.
 
 **Allocation.** As between you and the Licensor, and to the maximum extent permitted by applicable law, responsibility for events arising after output leaves the Software - including machine operation, operator and site conduct, and defects originating in the Vendor Software or the machines - rests with you and the relevant third parties, and not with the Licensor. This allocation does not affect liability that cannot be excluded under applicable mandatory law, including liability for death or personal injury caused by the Licensor's own negligence, and it does not bind any person who is not a party to this Agreement.
+
+**Evaluation and suitability.** You acknowledge that you have evaluated the Software and satisfied yourself that it is appropriate for your machine, your work and your needs, and that you understand the technical constraints of its use set out in the Documentation, before relying on it.
 
 ## 14. Export control and sanctions
 
