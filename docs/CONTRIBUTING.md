@@ -19,7 +19,7 @@ Issues closed for 1 to 3 are also locked. Fix it and open a new issue. Closed is
 - A feature request that was not discussed in Discussions > Ideas first.
 - More than one problem in one issue. Open one issue per problem.
 - A duplicate. Search open **and** closed issues first.
-- A bug in Biesse software, Autodesk Fusion or the machine itself. bsFusion support cannot fix those (see [DISCLAIMER.md](DISCLAIMER.md)).
+- A bug in Biesse software, Autodesk Fusion or the machine itself. bsFusion support cannot fix those (see [terms](/terms/)).
 - A bug on an old bsFusion version. Update, then check again.
 
 ## A good bug report
