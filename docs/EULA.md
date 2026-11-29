@@ -2,11 +2,11 @@
 
 ## 1. Agreement and acceptance
 
-This End User License Agreement ("Agreement") is a binding legal contract between **Polos AB**, a company registered in Sweden under company number 559507-8485 with registered address at Sandbacksgatan 2, 553 12 Jönköping, Sweden ("Licensor", "we", "us"), and the business entity that installs or uses the Software ("Licensee", "you").
+**Polos AB**, a company registered in Sweden under company number 559507-8485 with registered address at Sandbacksgatan 2, 553 12 Jönköping, Sweden ("Licensor", "we", "us"), grants you the license to use bsFusion together with its documentation (the "Software"), under the terms and conditions set out below. This End User License Agreement ("Agreement") is a binding legal contract between the Licensor and the business entity that installs or uses the Software ("Licensee", "you"), concerning the conditions and obligations to be respected for the correct and legitimate use of the Software.
 
-The Software is distributed through the Autodesk App Store (Autodesk Design and Make Marketplace). By selecting "Accept", or by installing, copying or using bsFusion together with its documentation (the "Software"), you agree to be bound by this Agreement. If you accept on behalf of a company or other organization, you represent that you are authorized to bind it, and "you" means that organization. If you do not agree, do not install or use the Software.
+By selecting "Accept", or by installing, copying, accessing or using the Software, you accept this Agreement and agree to be bound by it. If you accept on behalf of a company or other organization, you represent that you are authorized to bind it, and "you" means that organization. If you do not accept this Agreement, any use of the Software is precluded; do not install, access or use it.
 
-This Agreement is the separate end user license agreement between you and the Licensor. Where it is validly accepted, it replaces in its entirety the Autodesk App Store standard End User License Agreement that would otherwise apply to the Software.
+The Software is distributed through the Autodesk App Store (Autodesk Design and Make Marketplace). This Agreement is the separate end user license agreement between you and the Licensor. Where it is validly accepted, it replaces in its entirety the Autodesk App Store standard End User License Agreement that would otherwise apply to the Software. These terms apply to the fullest extent permitted by applicable law.
 
 ## 2. Definitions
 
