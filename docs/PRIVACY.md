@@ -18,7 +18,7 @@ Polos AB (organization number 559507-8485, Sandbacksgatan 2, 553 12 Jönköping,
 
 bsFusion is sold through the Autodesk App Store. Autodesk and its payment provider (PayPal or BlueSnap) handle the purchase and the payment data under their own privacy statements. Polos AB receives from them what it needs to deliver and support the license: the buyer's name, email address, Autodesk account, the purchase or subscription and its payment status. Polos AB never receives card details.
 
-This data is used to deliver the license, to keep the subscription status, to answer support requests, to keep accounts as the law requires (bookkeeping), and to act against misuse of the license (see the [terms](DISCLAIMER.md)).
+This data is used to deliver the license, to keep the subscription status, to answer support requests, to keep accounts as the law requires (bookkeeping), and to act against misuse of the license (see the [terms](/terms/)).
 
 ## The website
 

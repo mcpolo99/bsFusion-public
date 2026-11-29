@@ -52,7 +52,7 @@ include:
   - _pages
   - CONTRIBUTING.md
 
-# The terms keep one source (docs/DISCLAIMER.md) and one stable address, linked from the App Store listing and the add-in.
+# The documents (docs/) each keep one stable address, linked from the App Store listing and the add-in.
 defaults:
   - scope:
       path: ""
@@ -62,9 +62,13 @@ defaults:
       share: false
       read_time: false
   - scope:
-      path: docs/DISCLAIMER.md
+      path: docs/TERMS.md
     values:
       permalink: /terms/
+  - scope:
+      path: docs/EULA.md
+    values:
+      permalink: /eula/
   - scope:
       path: docs/CHANGELOG.md
     values:
