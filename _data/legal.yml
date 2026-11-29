@@ -1,0 +1,17 @@
+# The company and legal data for bsFusion, in one place - the source of truth. The site may reference it as
+# site.data.legal.*, and the tester agreement builder in the parent repo reads this very file through the
+# external/bsFusion-public submodule, so the data is never duplicated.
+licensor:
+  name: Polos AB
+  org_number: 559507-8485
+  address: Sandbacksgatan 2, 553 12 Jönköping, Sweden
+product: bsFusion
+support_email: support@polosab.com
+links:
+  privacy: https://bsfusion.docs.polosab.com/privacy/
+  terms: https://bsfusion.docs.polosab.com/terms/
+  eula: https://bsfusion.docs.polosab.com/eula/
+  issue_rules: https://bsfusion.docs.polosab.com/issue-rules/
+law:
+  country: Sweden
+  courts: the Swedish courts
