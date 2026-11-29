@@ -112,6 +112,8 @@ Autodesk Fusion and the Vendor Software are each licensed to you by their own ow
 
 The Licensor does not develop, control, warrant or support Autodesk Fusion or the Vendor Software, and is not responsible for them, for their output, or for any defect, error or damage originating in them. Any warranty, support or remedy for Autodesk Fusion or the Vendor Software is provided, if at all, by its own owner under its own terms. Your verification of programs in the Vendor Software's own environment (section 12) is itself governed by, and subject to, the Vendor Software's own license, including any restriction it places on use for safety-critical purposes; you are responsible for reading and complying with those terms.
 
+To the fullest extent permitted by applicable law, any liability arising from or connected with Autodesk Fusion or the Vendor Software - including their simulation, collision or clearance engines, their results, and any defect, error, omission or damage originating in them - rests with its own owner and with you, and not with the Licensor. The Licensor's responsibility is limited to the Software itself as described in this Agreement.
+
 Before relying on the Software with any particular Autodesk or Vendor Software, you are responsible for independently evaluating the characteristics and terms of that other software, which the Licensor neither restates nor replaces.
 
 ## 12. Machine simulation, inputs and verification
