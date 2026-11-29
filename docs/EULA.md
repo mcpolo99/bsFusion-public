@@ -1,7 +1,4 @@
----
-title: End-user license agreement (EULA)
-permalink: /eula/
----
+# End-user license agreement
 
 How bsFusion is licensed.
 
