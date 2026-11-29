@@ -35,12 +35,9 @@ footer:
     - label: support@polosab.com
       icon: fas fa-fw fa-envelope
       url: mailto:support@polosab.com
-    - label: Privacy
-      icon: fas fa-fw fa-user-shield
-      url: /privacy/
-    - label: Terms
-      icon: fas fa-fw fa-file-contract
-      url: /terms/
+    - label: Legal
+      icon: fas fa-fw fa-scale-balanced
+      url: /legal/
 
 # The repository readme is for GitHub only; the site's home is _pages/home.md.
 exclude:
