@@ -47,6 +47,12 @@ VIEW_ICONS = {
 <rect x="6" y="10" width="40" height="9" rx="3" fill="{STEEL}"/>
 <path d="M6 28 H46 M6 37 H46 M6 46 H46 M20 19 V54" stroke="{STEEL_LIGHT}" stroke-width="2"/>
 <g transform="translate(34 30)"><ellipse cx="12" cy="5" rx="12" ry="5" fill="{ORANGE}"/><path d="M0 5 V22 A12 5 0 0 0 24 22 V5" fill="{ORANGE}"/><path d="M0 11 A12 5 0 0 0 24 11 M0 17 A12 5 0 0 0 24 17" fill="none" stroke="{WHITE}" stroke-width="1.8"/></g>'''),
+    "Report": ("Report", f'''<path d="M27 16 L21 7 M37 16 L43 7" stroke="{STEEL_LIGHT}" stroke-width="3" stroke-linecap="round"/>
+<path d="M20 30 L9 25 M19 39 H8 M20 48 L10 54 M44 30 L55 25 M45 39 H56 M44 48 L54 54" stroke="{STEEL_LIGHT}" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="32" cy="21" r="8" fill="{STEEL}"/>
+<ellipse cx="32" cy="40" rx="14" ry="17" fill="{ORANGE}"/>
+<path d="M32 25 V57" stroke="{WHITE}" stroke-width="2.5"/>
+<circle cx="25" cy="35" r="3" fill="{SLATE}"/><circle cx="39" cy="35" r="3" fill="{SLATE}"/><circle cx="25" cy="46" r="3" fill="{SLATE}"/><circle cx="39" cy="46" r="3" fill="{SLATE}"/>'''),
 }
 
 THEME_BRAND = {"--bg": "#232a2f", "--panel": "#2b3439", "--field": "#1c2327", "--line": "#3c4a52", "--fg": "#e8ecee",
@@ -114,7 +120,7 @@ def sizes_table():
 def preview():
     return f'''<!doctype html><html><head><meta charset="utf-8"><title>bsFusion add-in icons</title>
 <style>{STYLE}</style></head><body><h1>bsFusion add-in icons</h1>
-<p>The six view icons in the bsFusion brand (slate, steel, wood, orange). The SVGs here are the source; the 256 px PNGs are for the Autodesk App Store listing (one per command).</p>
+<p>The add-in's icons in the bsFusion brand (slate, steel, wood, orange). The SVGs here are the source; the 256 px PNGs are for the Autodesk App Store listing (one per command).</p>
 <section><h2>Toolbar - light and dark</h2><p>32 px, as in Fusion's toolbar.</p>{toolbar("light", 32)}{toolbar("dark", 32)}</section>
 <section><h2>Each icon at size</h2>{sizes_table()}</section>
 <section><h2>Palette theme</h2><p>The bsFusion palette theme: slate background, orange accent; the status colors stay green / yellow / red.</p>
