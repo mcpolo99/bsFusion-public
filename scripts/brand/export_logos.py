@@ -3,9 +3,9 @@
     pip install -r requirements.txt
     python export_logos.py <Nunito[wght].ttf>
 
-The site's own images go to assets/images/brand (committed): icon/icon-64.svg (the site header), favicon/favicon-16.svg
-and favicon/apple-touch-icon-180.png (iOS takes no SVG). The rest goes to build/brand (git-ignored): logo/<name>.svg,
-icon/icon-64.svg, icon/icon-lineart-64.svg and icon/icon-120.png (the Autodesk App Store icon, PNG only).
+Everything goes to build/brand (git-ignored): logo/<name>.svg, icon/icon-64.svg, icon/icon-lineart-64.svg,
+icon/icon-120.png (the Autodesk App Store icon, PNG only), favicon/favicon-16.svg and favicon/apple-touch-icon-180.png
+(iOS takes no SVG). publish_web_images.py copies the site's own images from there into the repository.
 """
 import sys
 from pathlib import Path
@@ -17,7 +17,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 
 sys.path.insert(0, str(Path(__file__).parent))
 import logo_artwork as concept  # noqa: E402
-from brand_output import BUILD, PNG, SVG, WEB_IMAGES, sized, svg_at_size, write_png, write_svg  # noqa: E402
+from brand_output import BUILD, PNG, SVG, sized, svg_at_size, write_png, write_svg  # noqa: E402
 
 BLACK_WEIGHT = 900
 ICON_SIZE = 64
@@ -104,25 +104,19 @@ ICON_SVGS = {ICON: concept.VARIANTS["h1-color-icon"], "icon-lineart": concept.VA
 FAVICON_SVG = concept.VARIANTS["h3-favicon"]
 
 
-def write_web_images():
-    """The images the site shows: its header icon and its favicons."""
-    write_svg(svg_at_size(ICON_SVGS[ICON], ICON_SIZE), WEB_IMAGES / ICON / sized(ICON, ICON_SIZE, SVG))
-    favicons = WEB_IMAGES / FAVICON
-    write_svg(svg_at_size(FAVICON_SVG, FAVICON_SIZE), favicons / sized(FAVICON, FAVICON_SIZE, SVG))
-    write_png(FAVICON_SVG, APPLE_TOUCH_ICON, favicons / sized(APPLE_TOUCH, APPLE_TOUCH_ICON, PNG))
-
-
 def write_build_images(text):
     for name, markup in logo_svgs(text).items():
         write_svg(markup, BUILD / LOGO / f"{name}.{SVG}")
     icons = BUILD / ICON
     for name, markup in ICON_SVGS.items():
-        write_svg(markup, icons / sized(name, ICON_SIZE, SVG))
+        write_svg(svg_at_size(markup, ICON_SIZE), icons / sized(name, ICON_SIZE, SVG))
     write_png(ICON_SVGS[ICON], APP_STORE_ICON, icons / sized(ICON, APP_STORE_ICON, PNG))
+    favicons = BUILD / FAVICON
+    write_svg(svg_at_size(FAVICON_SVG, FAVICON_SIZE), favicons / sized(FAVICON, FAVICON_SIZE, SVG))
+    write_png(FAVICON_SVG, APPLE_TOUCH_ICON, favicons / sized(APPLE_TOUCH, APPLE_TOUCH_ICON, PNG))
 
 
 def main(font_file):
-    write_web_images()
     write_build_images(OutlinedText(font_file))
 
 
