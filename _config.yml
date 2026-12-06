@@ -42,6 +42,7 @@ footer:
 # The repository readme is for GitHub only; the site's home is _pages/home.md.
 exclude:
   - README.md
+  - notes
   - brand/README.md
   - brand/tools
   - brand/addin-icons/preview.html
