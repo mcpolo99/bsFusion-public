@@ -3,13 +3,10 @@
     pip install -r requirements.txt
     python export_logos.py <Nunito[wght].ttf>
 
-The site's own images go to assets/images/brand (committed): icon/icon.svg (the site header) and favicon/ (favicon.svg,
-favicon.ico, apple-touch-icon.png). Everything else goes to build/brand (git-ignored): logo/, icon/ and favicon/, each
-with svg/ and one folder per PNG width.
-
-Nunito (SIL Open Font License): https://github.com/google/fonts/tree/main/ofl/nunito
+The site's own images go to assets/images/brand (committed): icon/icon-64.svg (the site header), favicon/favicon-16.svg
+and favicon/apple-touch-icon-180.png (iOS takes no SVG). The rest goes to build/brand (git-ignored): logo/<name>.svg,
+icon/icon-64.svg, icon/icon-lineart-64.svg and icon/icon-120.png (the Autodesk App Store icon, PNG only).
 """
-import io
 import sys
 from pathlib import Path
 
@@ -17,15 +14,14 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
-from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
 import logo_artwork as concept  # noqa: E402
-from brand_output import WEB_IMAGES, rendered_png, write_kind, write_svg  # noqa: E402
+from brand_output import BUILD, PNG, SVG, WEB_IMAGES, sized, svg_at_size, write_png, write_svg  # noqa: E402
 
 BLACK_WEIGHT = 900
-ICON_SIZES = (16, 32, 48, 64, 128, 256, 512)
-FAVICON_SIZES = (16, 32, 48)
+ICON_SIZE = 64
+FAVICON_SIZE = 16
 APP_STORE_ICON = 120
 APPLE_TOUCH_ICON = 180
 
@@ -66,7 +62,6 @@ def logo(text, machine, name_color, publisher_color):
 
 
 STACKED_SIZE = 256  # the stacked logo's square: the machine above, the name and the publisher under it
-STACKED_PNG_SIZES = (512, 1024)
 
 
 def centered(text, runs, baseline, size, letter_spacing):
@@ -86,7 +81,8 @@ def stacked_logo(text, background, name_color, publisher_color):
     return concept.svg(body, f"0 0 {STACKED_SIZE} {STACKED_SIZE}", STACKED_SIZE, STACKED_SIZE)
 
 
-LOGO_WIDTH = 640
+LOGO = "logo"
+ICON = "icon"
 FAVICON = "favicon"
 APPLE_TOUCH = "apple-touch-icon"
 
@@ -104,32 +100,25 @@ def logo_svgs(text):
     }
 
 
-ICON_SVGS = {"icon": concept.VARIANTS["h1-color-icon"], "icon-lineart": concept.VARIANTS["h2-lineart-icon"]}
+ICON_SVGS = {ICON: concept.VARIANTS["h1-color-icon"], "icon-lineart": concept.VARIANTS["h2-lineart-icon"]}
 FAVICON_SVG = concept.VARIANTS["h3-favicon"]
-
-
-def favicon_ico():
-    images = [Image.open(io.BytesIO(rendered_png(FAVICON_SVG, size))) for size in FAVICON_SIZES]
-    out = io.BytesIO()
-    images[-1].save(out, "ICO", sizes=[(size, size) for size in FAVICON_SIZES], append_images=images[:-1])
-    return out.getvalue()
 
 
 def write_web_images():
     """The images the site shows: its header icon and its favicons."""
-    write_svg(ICON_SVGS["icon"], WEB_IMAGES / "icon" / "icon.svg")
+    write_svg(svg_at_size(ICON_SVGS[ICON], ICON_SIZE), WEB_IMAGES / ICON / sized(ICON, ICON_SIZE, SVG))
     favicons = WEB_IMAGES / FAVICON
-    write_svg(FAVICON_SVG, favicons / f"{FAVICON}.svg")
-    (favicons / f"{FAVICON}.ico").write_bytes(favicon_ico())
-    (favicons / f"{APPLE_TOUCH}.png").write_bytes(rendered_png(FAVICON_SVG, APPLE_TOUCH_ICON))
+    write_svg(svg_at_size(FAVICON_SVG, FAVICON_SIZE), favicons / sized(FAVICON, FAVICON_SIZE, SVG))
+    write_png(FAVICON_SVG, APPLE_TOUCH_ICON, favicons / sized(APPLE_TOUCH, APPLE_TOUCH_ICON, PNG))
 
 
 def write_build_images(text):
-    logos = logo_svgs(text)
-    stacked = {name: STACKED_PNG_SIZES for name in logos if name.startswith("logo-stacked")}
-    write_kind("logo", logos, {name: stacked.get(name, (LOGO_WIDTH,)) for name in logos})
-    write_kind("icon", ICON_SVGS, {"icon": (*ICON_SIZES, APP_STORE_ICON)})
-    write_kind(FAVICON, {FAVICON: FAVICON_SVG}, {FAVICON: (*FAVICON_SIZES, APPLE_TOUCH_ICON)})
+    for name, markup in logo_svgs(text).items():
+        write_svg(markup, BUILD / LOGO / f"{name}.{SVG}")
+    icons = BUILD / ICON
+    for name, markup in ICON_SVGS.items():
+        write_svg(markup, icons / sized(name, ICON_SIZE, SVG))
+    write_png(ICON_SVGS[ICON], APP_STORE_ICON, icons / sized(ICON, APP_STORE_ICON, PNG))
 
 
 def main(font_file):

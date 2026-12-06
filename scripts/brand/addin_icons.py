@@ -2,11 +2,11 @@
 
     python addin_icons.py
 
-writes build/brand/addin-icons (git-ignored): svg/<View>.svg, one per view (its name the add-in's icon folder), and
-<width>/<View>.png for the Autodesk App Store listing (per-command Ribbon/Toolbar Icon); and the preview into
+writes build/brand/addin-icons (git-ignored): <View>.svg, one per view (its name the add-in's icon folder), and
+<View>-256.png for the Autodesk App Store listing (per-command Ribbon/Toolbar Icon, PNG only); and the preview into
 .temp/brand. None of it is committed: the add-in builds its icons from these.
 """
-from brand_output import BUILD, SVG_FOLDER, write_kind, write_preview
+from brand_output import BUILD, PNG, SVG, sized, write_png, write_preview, write_svg
 
 SLATE = "#263238"
 STEEL = "#607d8b"
@@ -66,7 +66,7 @@ PREVIEW = "addin-icons-preview.html"
 
 
 def icon_source(name):
-    return (BUILD / ADDIN_ICONS / SVG_FOLDER / f"{name}.svg").as_uri()
+    return (BUILD / ADDIN_ICONS / f"{name}.{SVG}").as_uri()
 
 
 def icon_svg(body):
@@ -139,8 +139,11 @@ def preview():
 
 
 def main():
-    svgs = {name: icon_svg(body) for name, (_, body) in VIEW_ICONS.items()}
-    write_kind(ADDIN_ICONS, svgs, {name: (APP_STORE_ICON_WIDTH,) for name in svgs})
+    folder = BUILD / ADDIN_ICONS
+    for name, (_, body) in VIEW_ICONS.items():
+        markup = icon_svg(body)
+        write_svg(markup, folder / f"{name}.{SVG}")
+        write_png(markup, APP_STORE_ICON_WIDTH, folder / sized(name, APP_STORE_ICON_WIDTH, PNG))
     print(write_preview(PREVIEW, preview()))
 
 

@@ -4,7 +4,7 @@ name: polosab.com
 description: Your Biesse machine inside Autodesk Fusion. Support, terms and conditions and changelog for bsFusion. For business customers only.
 url: https://bsfusion.docs.polosab.com
 repository: mcpolo99/bsFusion-public
-logo: /assets/images/brand/icon/icon.svg
+logo: /assets/images/brand/icon/icon-64.svg
 
 remote_theme: mmistakes/minimal-mistakes@4.26.2
 minimal_mistakes_skin: contrast
