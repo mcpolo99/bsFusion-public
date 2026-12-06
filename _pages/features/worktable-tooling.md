@@ -8,7 +8,7 @@ sidebar:
 ![Worktable tooling icon](/assets/images/brand/addin-icons/WorktableTooling.svg){: .feature-icon}
 Place the worktable of the selected setup: where the bars and pods stand and which jigs (vacuum cups, clamps) sit on them, so the panel lies safely and every cut stays clear of them. The program sets the worktable on the machine; Simulate shows it as the setup's fixture.
 
-{% include figure popup=true image_path="/assets/images/features/worktable-tooling.webp" alt="Worktable tooling: the bars and pods placed under the panel, with the supports catalog" caption="Worktable tooling: pods placed under the panel, picked from the machine's supports. Click to enlarge." %}
+{% include figure popup=true image_path="/assets/images/features/worktable-tooling.webp" alt="Worktable tooling overview" caption="Worktable tooling overview." %}
 
 ## Placing the panel and the table
 
