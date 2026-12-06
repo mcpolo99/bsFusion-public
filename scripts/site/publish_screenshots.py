@@ -1,9 +1,9 @@
 """Crops the Features page's screenshots from their raw captures and writes them into assets/images/features, always
 compressed (a WebP at most image_compression.PHOTO_MAX_WIDTH wide).
 
-    python scripts/site/publish_screenshots.py [<folder of the raw captures>]
+    python scripts/site/publish_screenshots.py <folder of the raw captures>
 
-The raw captures (full-screen PNGs) are never committed; they default to .temp/images-for-page.
+The raw captures (full-screen PNGs) are never committed; their folder is given each run.
 """
 import io
 import sys
@@ -15,7 +15,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from image_compression import WEBP, compressed_photo  # noqa: E402
 
 REPOSITORY = Path(__file__).resolve().parents[2]
-RAW_CAPTURES = REPOSITORY / ".temp" / "images-for-page"
 FEATURE_IMAGES = REPOSITORY / "assets" / "images" / "features"
 WHOLE_CAPTURE = None
 
@@ -36,7 +35,7 @@ def cropped_png(capture, box):
     return out.getvalue()
 
 
-def main(raw_captures=RAW_CAPTURES):
+def main(raw_captures):
     FEATURE_IMAGES.mkdir(parents=True, exist_ok=True)
     for name, (capture, box) in SCREENSHOTS.items():
         target = FEATURE_IMAGES / f"{name}.{WEBP}"
@@ -45,4 +44,6 @@ def main(raw_captures=RAW_CAPTURES):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:2])
+    if len(sys.argv) != 2:
+        sys.exit("usage: publish_screenshots.py <folder of the raw captures>")
+    main(sys.argv[1])
