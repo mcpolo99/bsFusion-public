@@ -13,7 +13,16 @@ bsFusion brings your woodworking CNC machine into Autodesk Fusion's Manufacture 
 
 ## Where to find it
 
-bsFusion adds its own BSFUSION group to the toolbar of Fusion's Manufacture workspace: Machine tooling, Tool library, Worktable tooling, Simulate, Settings and Report a problem.
+bsFusion adds its own BSFUSION group to the toolbar of Fusion's Manufacture workspace:
+
+| | Command | What it opens |
+|---|---|---|
+| ![Machine tooling](/assets/images/brand/addin-icons/MachineTooling.svg){: .feature-icon} | Machine tooling | The magazines, spindles and tools, as the controller keeps them |
+| ![Tool library](/assets/images/brand/addin-icons/ToolLibrary.svg){: .feature-icon} | Tool library | Fusion's tool libraries, kept in step with the machine |
+| ![Worktable tooling](/assets/images/brand/addin-icons/WorktableTooling.svg){: .feature-icon} | Worktable tooling | The bars, pods and jigs your panel lies on |
+| ![Simulate (XNC)](/assets/images/brand/addin-icons/Simulate.svg){: .feature-icon} | Simulate (XNC) | The program run on the controller's own engine |
+| ![Settings](/assets/images/brand/addin-icons/Settings.svg){: .feature-icon} | Settings | The machine and the add-in's settings |
+| ![Report a problem](/assets/images/brand/addin-icons/Report.svg){: .feature-icon} | Report a problem | Send a problem report to support |
 
 {% include figure image_path="/assets/images/features/bsfusion-toolbar.webp" alt="The BSFUSION group in Fusion's Manufacture toolbar" caption="The BSFUSION group in the Manufacture toolbar." %}
 
@@ -27,20 +36,24 @@ Import your machine once, from a machine backup or its machine folder. bsFusion 
 
 ## Machine tooling
 
+![Machine tooling icon](/assets/images/brand/addin-icons/MachineTooling.svg){: .feature-icon}
 See which tool sits in which magazine holder and on which spindle, as the controller keeps it, and change it: place a tool in a holder, take one out, mount a tool on a spindle, unmount it - each only where it fits. Make a new tool from one of the controller's own tool templates, with your name, sizes and speeds. Your changes reach Fusion's tool library, and - where it applies - the controller's own tool data. Changes made on the controller are picked up too.
 
 ## Worktable
 
+![Worktable icon](/assets/images/brand/addin-icons/WorktableTooling.svg){: .feature-icon}
 Place the worktable your panel lies on: the bars and pods, and the jigs (vacuum cups, clamps) on them, so the panel is held safely and every cut stays clear. Set where the panel sits and how its program is laid out - moved, turned or mirrored across the table. An auto-place can set the pods and cups for you, clear of the cuts. The placed worktable goes into the program and is shown in the simulation.
 
 {% include figure image_path="/assets/images/features/worktable-tooling.webp" alt="Worktable tooling: the bars and pods placed under the panel, with the supports catalog" caption="Worktable tooling: pods placed under the panel, picked from the machine's supports." %}
 
 ## Tool library
 
+![Tool library icon](/assets/images/brand/addin-icons/ToolLibrary.svg){: .feature-icon}
 Keep Fusion's tool libraries in step with the machine: each tool's cutter, cutting data and holder, and the machine's own speeds, kept together so a change in one place carries to the other. Manage the tool holders the tools sit in. A tool's real shape can be drawn in Fusion and read back, so what you program and what you simulate match the tool on the machine.
 
 ## Simulate
 
+![Simulate icon](/assets/images/brand/addin-icons/Simulate.svg){: .feature-icon}
 Run a setup's program on the controller's own engine in simulation - its real interpreter, not an approximation - and play it back on the whole machine: the heads, the tools, the worktable and the panel being cut. Collisions between the tools, heads, machine, worktable, jigs and panel are checked as it plays, each listed with the moment it happens. The program's lines are shown as they run, so you can follow the machine against its code.
 
 ## Post processing
@@ -49,6 +62,7 @@ Post from Fusion as you normally would. Before every post, bsFusion brings the m
 
 ## Machine data
 
+![Machine data icon](/assets/images/brand/addin-icons/MachineData.svg){: .feature-icon}
 Read the controller's own tables, as the controller keeps them, without leaving Fusion - a read-only look at the machine's data when you need to check it.
 
 ## What you need
