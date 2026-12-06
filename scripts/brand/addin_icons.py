@@ -20,15 +20,13 @@ VIEW_ICONS = {
     "Settings": ("Settings", f'''<path d="M32 6 l5 6 8-2 2 8 8 2-2 8 6 5-6 5 2 8-8 2-2 8-8-2-5 6-5-6-8 2-2-8-8-2 2-8-6-5 6-5-2-8 8-2 2-8 8 2z" fill="{STEEL}"/>
 <circle cx="32" cy="32" r="12" fill="{WHITE}"/>
 <path d="M22 36 L32 41 L42 36 L32 31 Z" fill="{WOOD}"/><path d="M26 33 L26 27 L36 22" fill="none" stroke="{ORANGE}" stroke-width="3" stroke-linecap="round"/>'''),
-    "WorktableTooling": ("Worktable tooling", f'''<rect x="4" y="4" width="56" height="56" rx="10" fill="{SLATE}"/>
-<rect x="13" y="9" width="6" height="46" rx="3" fill="{STEEL_LIGHT}"/>
+    "WorktableTooling": ("Worktable tooling", f'''<rect x="13" y="9" width="6" height="46" rx="3" fill="{STEEL_LIGHT}"/>
 <rect x="29" y="9" width="6" height="46" rx="3" fill="{STEEL_LIGHT}"/>
 <rect x="45" y="9" width="6" height="46" rx="3" fill="{STEEL_LIGHT}"/>
 <g stroke="{SLATE}" stroke-width="2"><rect x="11" y="14" width="10" height="9" rx="2" fill="{ORANGE}"/><rect x="11" y="36" width="10" height="9" rx="2" fill="{WOOD}"/>
 <rect x="27" y="22" width="10" height="9" rx="2" fill="{WOOD}"/><rect x="27" y="42" width="10" height="9" rx="2" fill="{ORANGE}"/>
 <rect x="43" y="14" width="10" height="9" rx="2" fill="{WOOD}"/><rect x="43" y="34" width="10" height="9" rx="2" fill="{ORANGE}"/></g>'''),
-    "MachineTooling": ("Machine tooling", f'''<rect x="4" y="4" width="56" height="56" rx="10" fill="{SLATE}"/>
-<rect x="9" y="46" width="46" height="6" rx="3" fill="{STEEL}"/>
+    "MachineTooling": ("Machine tooling", f'''<rect x="9" y="46" width="46" height="6" rx="3" fill="{STEEL}"/>
 <circle cx="15" cy="49" r="3.4" fill="{STEEL_LIGHT}"/><circle cx="32" cy="49" r="3.4" fill="{STEEL_LIGHT}"/><circle cx="49" cy="49" r="3.4" fill="{STEEL_LIGHT}"/>
 <path d="M11 42 V17 L17 11 H24 L26 15 L23 18 V24 A9 9 0 0 0 41 24 V18 L38 15 L40 11 H47 L53 17 V42 Z" fill="{STEEL_LIGHT}"/>
 <path d="M11 36 H53 V42 H11 Z" fill="{STEEL}"/>

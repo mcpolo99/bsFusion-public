@@ -7,9 +7,7 @@
 @import "minimal-mistakes/skins/dark";
 @import "minimal-mistakes";
 
-// The brand's icons and the site logo are drawn on a dark slate tile: on the dark page they sit on a light chip, so
-// their outline stays visible.
-.feature-icon,
+// The site logo is drawn on a dark slate tile: on the dark page it sits on a light chip, so its outline stays visible.
 .site-logo img {
   background: #eceff1;
   border-radius: 12px;
