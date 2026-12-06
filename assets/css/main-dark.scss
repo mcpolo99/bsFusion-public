@@ -6,3 +6,17 @@
 
 @import "minimal-mistakes/skins/dark";
 @import "minimal-mistakes";
+
+// The brand's icons and the site logo are drawn on a dark slate tile: on the dark page they sit on a light chip, so
+// their outline stays visible.
+.feature-icon,
+.site-logo img {
+  background: #eceff1;
+  border-radius: 12px;
+  padding: 3px;
+}
+
+// The theme's dark skin leaves the warning notice's text near black on its dark amber.
+.notice--warning {
+  color: #f5f5f5;
+}
