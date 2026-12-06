@@ -11,6 +11,16 @@ bsFusion brings your woodworking CNC machine into Autodesk Fusion's Manufacture 
 **In development.** bsFusion is being developed, and its features and how they work may change. What is described here is the direction of the product, not a fixed specification or a promise; the current build is what decides what it does.
 {: .notice--warning}
 
+## Where to find it
+
+bsFusion adds its own BSFUSION group to the toolbar of Fusion's Manufacture workspace: Machine tooling, Tool library, Worktable tooling, Simulate, Settings and Report a problem.
+
+{% include figure image_path="/assets/images/features/bsfusion-toolbar.webp" alt="The BSFUSION group in Fusion's Manufacture toolbar" caption="The BSFUSION group in the Manufacture toolbar." %}
+
+The same commands are under Utilities > Add-ins > bsFusion.
+
+{% include figure image_path="/assets/images/features/addins-menu.webp" alt="The bsFusion menu under Utilities, Add-ins" caption="The bsFusion menu under Utilities > Add-ins." %}
+
 ## Machine import
 
 Import your machine once, from a machine backup or its machine folder. bsFusion reads the machine as the controller keeps it - its axes, heads, spindles and aggregates, magazines and tools, and its configuration - and sets it up in Fusion. Where a machine part has no 3D shape of its own, bsFusion fills it from the shapes it ships with; a part it cannot show is listed, so nothing is silently missing.
@@ -22,6 +32,8 @@ See which tool sits in which magazine holder and on which spindle, as the contro
 ## Worktable
 
 Place the worktable your panel lies on: the bars and pods, and the jigs (vacuum cups, clamps) on them, so the panel is held safely and every cut stays clear. Set where the panel sits and how its program is laid out - moved, turned or mirrored across the table. An auto-place can set the pods and cups for you, clear of the cuts. The placed worktable goes into the program and is shown in the simulation.
+
+{% include figure image_path="/assets/images/features/worktable-tooling.webp" alt="Worktable tooling: the bars and pods placed under the panel, with the supports catalog" caption="Worktable tooling: pods placed under the panel, picked from the machine's supports." %}
 
 ## Tool library
 
