@@ -3,46 +3,23 @@
 Every image is an SVG; a PNG is made only where its consumer takes no SVG (iOS home-screen icon, Autodesk App Store).
 Only the images the site shows are committed (assets/images/brand); the rest - the logo set, the icons, the add-in's
 view icons - is built into build/brand (git-ignored), one folder per kind. Previews go to .temp/brand (git-ignored).
-Every SVG is written with its numbers rounded, every PNG as a palette PNG.
+Every image is compressed, always (scripts/image_compression.py).
 """
-import io
 import re
+import sys
 from pathlib import Path
 
 import resvg_py
-from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from image_compression import PNG, SVG, compact_svg, compressed_png, write_compacted_copy  # noqa: E402,F401
 
 REPOSITORY = Path(__file__).resolve().parents[2]
 WEB_IMAGES = REPOSITORY / "assets" / "images" / "brand"
 BUILD = REPOSITORY / "build" / "brand"
 PREVIEWS = REPOSITORY / ".temp" / "brand"
 
-SVG = "svg"
-PNG = "png"
-SVG_DECIMALS = 2
-PALETTE_COLORS = 256
-DECIMAL_NUMBER = re.compile(r"-?\d+\.\d+")
-SPACE_BETWEEN_TAGS = re.compile(r">\s+<")
 ROOT_SIZE = re.compile(r'width="[^"]*" height="[^"]*"')
-
-
-def _rounded(match):
-    text = f"{float(match.group()):.{SVG_DECIMALS}f}".rstrip("0").rstrip(".")
-    return "0" if text in ("", "-0") else text
-
-
-def compact_svg(markup):
-    """The SVG with every number rounded and no whitespace between its tags."""
-    return SPACE_BETWEEN_TAGS.sub("><", DECIMAL_NUMBER.sub(_rounded, markup)).strip() + "\n"
-
-
-def compressed_png(png):
-    """The PNG re-encoded as a 256-color palette PNG (flat brand colors: no visible change)."""
-    image = Image.open(io.BytesIO(png)).convert("RGBA")
-    palette = image.quantize(colors=PALETTE_COLORS, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
-    out = io.BytesIO()
-    palette.save(out, "PNG", optimize=True)
-    return out.getvalue()
 
 
 def rendered_png(svg_markup, width):
