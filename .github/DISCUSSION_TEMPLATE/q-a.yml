@@ -5,46 +5,13 @@ body:
     attributes:
       value: |
         **This forum is public.** Never post machine backups, serials, customer or company data. For those, email support@polosab.com.
-  - type: markdown
-    attributes:
-      value: "### Setup"
   - type: input
     id: bsfusion-version
     attributes:
       label: bsFusion version
       description: From the bsFusion About view.
-      placeholder: "1.2.0"
     validations:
       required: true
-  - type: input
-    id: fusion-version
-    attributes:
-      label: Fusion version
-      description: From Fusion's Help > About.
-      placeholder: "2.0.21000"
-    validations:
-      required: true
-  - type: input
-    id: windows-version
-    attributes:
-      label: Windows version
-      placeholder: "Windows 11 24H2"
-    validations:
-      required: true
-  - type: dropdown
-    id: controller
-    attributes:
-      label: Controller software on this PC
-      options:
-        - Not installed
-        - Installed, not running
-        - Installed and running
-        - Don't know
-    validations:
-      required: true
-  - type: markdown
-    attributes:
-      value: "### Question"
   - type: textarea
     id: question
     attributes:
