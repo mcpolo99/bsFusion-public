@@ -32,17 +32,6 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: machine-mode
-    attributes:
-      label: Machine mode
-      description: From bsFusion's Settings.
-      options:
-        - Virtual (this PC runs the controller in simulation)
-        - Installed on the machine
-        - Don't know
-    validations:
-      required: true
-  - type: dropdown
     id: controller
     attributes:
       label: Controller software on this PC

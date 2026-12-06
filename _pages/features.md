@@ -12,7 +12,7 @@ bsFusion brings your woodworking CNC machine into Autodesk Fusion's Manufacture 
 
 | | Feature | What it is for |
 |---|---|---|
-| [![Settings](/assets/images/brand/addin-icons/Settings.svg){: .feature-icon}](/features/settings/) | [Settings](/features/settings/) | Your machines, importing a machine, the machine mode, the controller engine and the post's settings |
+| [![Settings](/assets/images/brand/addin-icons/Settings.svg){: .feature-icon}](/features/settings/) | [Settings](/features/settings/) | Your machines, importing a machine, the controller engine and the post's settings |
 | [![Machine tooling](/assets/images/brand/addin-icons/MachineTooling.svg){: .feature-icon}](/features/machine-tooling/) | [Machine tooling](/features/machine-tooling/) | Which tool is in which magazine holder and on which spindle, as the controller keeps it |
 | [![Worktable tooling](/assets/images/brand/addin-icons/WorktableTooling.svg){: .feature-icon}](/features/worktable-tooling/) | [Worktable tooling](/features/worktable-tooling/) | The bars, pods and jigs the panel lies on, placed clear of the cuts |
 | [![Tool library](/assets/images/brand/addin-icons/ToolLibrary.svg){: .feature-icon}](/features/tool-library/) | [Tool library](/features/tool-library/) | Fusion's tool libraries, the machine's tool speeds and the tool holders |
