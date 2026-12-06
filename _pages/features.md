@@ -29,6 +29,4 @@ The commands are in the BSFUSION group of the Manufacture toolbar and under Util
 - Autodesk Fusion on Windows (64-bit).
 - For the controller features (Simulate and the machine data): the machine vendor's software installed and licensed on the same computer. Without it, those features are switched off and the rest still works.
 
-bsFusion does not yet include a complete 3D model of every machine; a correct model of your machine can be requested from [support@polosab.com](mailto:support@polosab.com).
-
 Questions about a feature, or something you wish it did? [Ask or suggest it](/support/).
