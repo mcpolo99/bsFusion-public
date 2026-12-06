@@ -16,6 +16,8 @@ features:
     children:
       - title: Overview
         url: /features/
+      - title: Where to find it
+        url: /features/where-to-find-it/
       - title: Settings
         url: /features/settings/
       - title: Machine tooling
