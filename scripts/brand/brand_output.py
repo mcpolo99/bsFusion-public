@@ -69,6 +69,15 @@ def svg_at_size(svg_markup, size):
     return ROOT_SIZE.sub(f'width="{size}" height="{size}"', svg_markup, count=1)
 
 
+def write_compacted_copy(source, target):
+    """The image copied, compacted again on the way: an SVG with its numbers rounded, a PNG as a palette PNG."""
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if source.suffix == f".{SVG}":
+        write_svg(source.read_text(encoding="utf-8"), target)
+        return
+    target.write_bytes(compressed_png(source.read_bytes()))
+
+
 def write_preview(name, html):
     PREVIEWS.mkdir(parents=True, exist_ok=True)
     target = PREVIEWS / name
