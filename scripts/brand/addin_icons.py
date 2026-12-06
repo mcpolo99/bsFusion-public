@@ -1,12 +1,12 @@
 """The add-in's view icons in the bsFusion brand (slate, steel, wood, orange) and the palettes' brand theme.
 
-    python addin_icons.py ../addin-icons [<the add-in's icons folder>]
+    python addin_icons.py
 
-writes one SVG per view (its name the add-in's icon folder) and preview.html; with the add-in's icons folder the
-preview also sets each icon beside the one it replaces.
+writes build/brand/addin-icons (git-ignored): <View>.svg, one per view (its name the add-in's icon folder), and
+<View>-256.png for the Autodesk App Store listing (per-command Ribbon/Toolbar Icon, PNG only); and the preview into
+.temp/brand. None of it is committed: the add-in builds its icons from these.
 """
-import sys
-from pathlib import Path
+from brand_output import BUILD, PNG, SVG, sized, write_png, write_preview, write_svg
 
 SLATE = "#263238"
 STEEL = "#607d8b"
@@ -47,14 +47,26 @@ VIEW_ICONS = {
 <rect x="6" y="10" width="40" height="9" rx="3" fill="{STEEL}"/>
 <path d="M6 28 H46 M6 37 H46 M6 46 H46 M20 19 V54" stroke="{STEEL_LIGHT}" stroke-width="2"/>
 <g transform="translate(34 30)"><ellipse cx="12" cy="5" rx="12" ry="5" fill="{ORANGE}"/><path d="M0 5 V22 A12 5 0 0 0 24 22 V5" fill="{ORANGE}"/><path d="M0 11 A12 5 0 0 0 24 11 M0 17 A12 5 0 0 0 24 17" fill="none" stroke="{WHITE}" stroke-width="1.8"/></g>'''),
+    "Report": ("Report", f'''<path d="M27 16 L21 7 M37 16 L43 7" stroke="{STEEL_LIGHT}" stroke-width="3" stroke-linecap="round"/>
+<path d="M20 30 L9 25 M19 39 H8 M20 48 L10 54 M44 30 L55 25 M45 39 H56 M44 48 L54 54" stroke="{STEEL_LIGHT}" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="32" cy="21" r="8" fill="{STEEL}"/>
+<ellipse cx="32" cy="40" rx="14" ry="17" fill="{ORANGE}"/>
+<path d="M32 25 V57" stroke="{WHITE}" stroke-width="2.5"/>
+<circle cx="25" cy="35" r="3" fill="{SLATE}"/><circle cx="39" cy="35" r="3" fill="{SLATE}"/><circle cx="25" cy="46" r="3" fill="{SLATE}"/><circle cx="39" cy="46" r="3" fill="{SLATE}"/>'''),
 }
 
-THEME_TODAY = {"--bg": "#2b2f36", "--panel": "#333840", "--field": "#22262c", "--line": "#474d56", "--fg": "#e6e6e6",
-               "--dim": "#9aa3ad", "--accent": "#2d6cb3", "--sel": "#4fa3ff", "--ok": "#8fd18f", "--warn": "#f0c060",
-               "--bad": "#ff6b6b"}
 THEME_BRAND = {"--bg": "#232a2f", "--panel": "#2b3439", "--field": "#1c2327", "--line": "#3c4a52", "--fg": "#e8ecee",
                "--dim": "#9fb0b9", "--accent": ORANGE, "--sel": "#ffab91", "--ok": "#8fd18f", "--warn": "#f0c060",
                "--bad": "#ff6b6b"}
+
+
+ADDIN_ICONS = "addin-icons"
+APP_STORE_ICON_WIDTH = 256
+PREVIEW = "addin-icons-preview.html"
+
+
+def icon_source(name):
+    return (BUILD / ADDIN_ICONS / f"{name}.{SVG}").as_uri()
 
 
 def icon_svg(body):
@@ -73,16 +85,10 @@ def palette_mock(theme, title):
 
 
 def toolbar(theme_class, size):
-    tools = "".join(f'<div class="tool"><img src="{name}.svg" width="{size}"><span>{label}</span></div>'
+    tools = "".join(f'<div class="tool"><img src="{icon_source(name)}" width="{size}"><span>{label}</span></div>'
                     for name, (label, _) in VIEW_ICONS.items())
     return f'<div class="toolbar {theme_class}">{tools}</div>'
 
-
-def comparison(today_icons):
-    return "".join(f'''<tr><td>{label}</td><td class="light-cell"><img src="{today_icons}/{name}/32x32.png" width="32"></td>
-<td class="light-cell"><img src="{name}.svg" width="32"></td><td class="dark-cell"><img src="{today_icons}/{name}/32x32.png" width="32"></td>
-<td class="dark-cell"><img src="{name}.svg" width="32"></td><td class="light-cell"><img src="{name}.svg" width="16"> <img src="{name}.svg" width="64"></td></tr>'''
-                   for name, (label, _) in VIEW_ICONS.items())
 
 
 STYLE = """
@@ -108,26 +114,38 @@ table.compare td, table.compare th { padding: 8px 14px; text-align: center; } .l
 """
 
 
-def preview(today_icons):
-    return f'''<!doctype html><html><head><meta charset="utf-8"><title>bsFusion add-in icons and theme - samples</title>
-<style>{STYLE}</style></head><body><h1>bsFusion add-in - icons and theme (samples)</h1>
-<p>The six view icons redrawn in the bsFusion brand (slate, steel, wood, orange), and the palettes' color theme with the brand's orange accent.</p>
-<section><h2>Toolbar - Fusion light and dark</h2><p>32 px, as in Fusion's toolbar.</p>{toolbar("light", 32)}{toolbar("dark", 32)}</section>
-<section><h2>Today vs new</h2><p>32 px on light and dark, and the new icon at 16 and 64 px.</p>
-<table class="compare"><tr><th>View</th><th>Today (light)</th><th>New (light)</th><th>Today (dark)</th><th>New (dark)</th><th>New 16 / 64</th></tr>{comparison(today_icons)}</table></section>
-<section><h2>Palette theme</h2><p>Today's palettes (blue accent) and the brand theme (orange accent, slate background). Status colors stay.</p>
-<div class="row">{palette_mock(THEME_TODAY, "Machine tooling - today")}{palette_mock(THEME_BRAND, "Machine tooling - bsFusion theme")}</div></section>
+def sizes_table():
+    sizes = (16, 24, 32, 64, 128)
+    head = "".join(f"<th>{s} px</th>" for s in sizes)
+    rows = "".join(
+        f'<tr><td>{label}</td>'
+        + "".join(f'<td class="light-cell"><img src="{icon_source(name)}" width="{s}"></td>' for s in sizes)
+        + "</tr>"
+        for name, (label, _) in VIEW_ICONS.items()
+    )
+    return f'<table class="compare"><tr><th>View</th>{head}</tr>{rows}</table>'
+
+
+def preview():
+    return f'''<!doctype html><html><head><meta charset="utf-8"><title>bsFusion add-in icons</title>
+<style>{STYLE}</style></head><body><h1>bsFusion add-in icons</h1>
+<p>The add-in's icons in the bsFusion brand (slate, steel, wood, orange). The SVGs here are the source; the 256 px PNGs are for the Autodesk App Store listing (one per command).</p>
+<section><h2>Toolbar - light and dark</h2><p>32 px, as in Fusion's toolbar.</p>{toolbar("light", 32)}{toolbar("dark", 32)}</section>
+<section><h2>Each icon at size</h2>{sizes_table()}</section>
+<section><h2>Palette theme</h2><p>The bsFusion palette theme: slate background, orange accent; the status colors stay green / yellow / red.</p>
+<div class="row">{palette_mock(THEME_BRAND, "Machine tooling")}</div></section>
 </body></html>
 '''
 
 
-def main(out_dir, today_icons=""):
-    out = Path(out_dir)
-    out.mkdir(parents=True, exist_ok=True)
+def main():
+    folder = BUILD / ADDIN_ICONS
     for name, (_, body) in VIEW_ICONS.items():
-        (out / f"{name}.svg").write_text(icon_svg(body), encoding="utf-8")
-    (out / "preview.html").write_text(preview(today_icons), encoding="utf-8")
+        markup = icon_svg(body)
+        write_svg(markup, folder / f"{name}.{SVG}")
+        write_png(markup, APP_STORE_ICON_WIDTH, folder / sized(name, APP_STORE_ICON_WIDTH, PNG))
+    print(write_preview(PREVIEW, preview()))
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main()
