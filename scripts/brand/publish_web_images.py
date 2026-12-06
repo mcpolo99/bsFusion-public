@@ -2,7 +2,8 @@
 
     python publish_web_images.py
 
-Run export_logos.py first; only the images the site shows are copied, each compacted on the way.
+Run export_logos.py first; only the images the site shows are copied, each always compressed on the way
+(brand_output.write_compacted_copy); the size before and after is printed.
 """
 import sys
 
@@ -20,8 +21,9 @@ def main():
     if missing:
         sys.exit(f"not built yet: {', '.join(missing)} (run export_logos.py first)")
     for image in SITE_IMAGES:
-        write_compacted_copy(BUILD / image, WEB_IMAGES / image)
-        print(WEB_IMAGES / image)
+        source = BUILD / image
+        target = write_compacted_copy(source, WEB_IMAGES / image)
+        print(f"{source.stat().st_size:>7} -> {target.stat().st_size:>7} bytes  {target}")
 
 
 if __name__ == "__main__":
