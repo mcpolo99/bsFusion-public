@@ -9,3 +9,24 @@ main:
     url: /issue-rules/
   - title: Legal
     url: /legal/
+
+# The Features sidebar: the overview and one page per add-in command.
+features:
+  - title: Features
+    children:
+      - title: Overview
+        url: /features/
+      - title: Settings
+        url: /features/settings/
+      - title: Machine tooling
+        url: /features/machine-tooling/
+      - title: Worktable tooling
+        url: /features/worktable-tooling/
+      - title: Tool library
+        url: /features/tool-library/
+      - title: Simulate
+        url: /features/simulate/
+      - title: Machine data
+        url: /features/machine-data/
+      - title: Report a problem
+        url: /features/report-a-problem/
