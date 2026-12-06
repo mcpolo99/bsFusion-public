@@ -17,33 +17,9 @@ intro:
       **For business customers only.** bsFusion is provided as is, without warranty or liability, with no refunds.
       By buying, downloading, installing or using it you agree to the full [terms and conditions](/terms/).
       Read them before you buy. bsFusion will be available on the [Autodesk App Store](https://apps.autodesk.com/).
-features_import:
-  - title: "Machine import"
-    excerpt: "Import a machine once, from its backup or machine folder: axes, heads, spindles, magazines and tools, as the controller keeps them."
-  - title: "Machine tooling"
-    excerpt: "See which tool sits in which magazine holder and on which spindle. Place, take out, mount and unmount tools where they fit."
-  - title: "Worktable"
-    excerpt: "Place the bars, pods and jigs the panel lies on, so every cut stays clear of them. The program sets them on the machine."
-features_program:
-  - title: "Tool library"
-    excerpt: "Fusion's tool libraries in step with the machine: cutters, cutting data and holders, written back to the machine's data."
-  - title: "Simulate"
-    excerpt: "Run the program on the controller's own interpreter in simulation and watch it on the whole machine: heads, tools, worktable and panel."
-  - title: "Post processing"
-    excerpt: "Post from Fusion as usual. Before every post the machine, its tools and its decisions are brought up to date."
 ---
 
 {% include feature_row id="intro" type="center" %}
-
-<h2 id="features">Features</h2>
-
-<p>bsFusion is in development; its features and how they work may change. <a href="/features/">See all features</a>.</p>
-
-{% include feature_row id="features_import" %}
-
-{% include feature_row id="features_program" %}
-
-<p><a class="btn btn--primary" href="/features/">All features</a></p>
 
 ## How it works
 
