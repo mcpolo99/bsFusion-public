@@ -1,12 +1,12 @@
 """The add-in's view icons in the bsFusion brand (slate, steel, wood, orange) and the palettes' brand theme.
 
-    python addin_icons.py ../addin-icons [<the add-in's icons folder>]
+    python addin_icons.py
 
-writes one SVG per view (its name the add-in's icon folder) and preview.html; with the add-in's icons folder the
-preview also sets each icon beside the one it replaces.
+writes build/brand/addin-icons (git-ignored): svg/<View>.svg, one per view (its name the add-in's icon folder), and
+<width>/<View>.png for the Autodesk App Store listing (per-command Ribbon/Toolbar Icon); and the preview into
+.temp/brand. None of it is committed: the add-in builds its icons from these.
 """
-import sys
-from pathlib import Path
+from brand_output import BUILD, SVG_FOLDER, write_kind, write_preview
 
 SLATE = "#263238"
 STEEL = "#607d8b"
@@ -60,6 +60,15 @@ THEME_BRAND = {"--bg": "#232a2f", "--panel": "#2b3439", "--field": "#1c2327", "-
                "--bad": "#ff6b6b"}
 
 
+ADDIN_ICONS = "addin-icons"
+APP_STORE_ICON_WIDTH = 256
+PREVIEW = "addin-icons-preview.html"
+
+
+def icon_source(name):
+    return (BUILD / ADDIN_ICONS / SVG_FOLDER / f"{name}.svg").as_uri()
+
+
 def icon_svg(body):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">\n{body}\n</svg>\n'
 
@@ -76,7 +85,7 @@ def palette_mock(theme, title):
 
 
 def toolbar(theme_class, size):
-    tools = "".join(f'<div class="tool"><img src="{name}.svg" width="{size}"><span>{label}</span></div>'
+    tools = "".join(f'<div class="tool"><img src="{icon_source(name)}" width="{size}"><span>{label}</span></div>'
                     for name, (label, _) in VIEW_ICONS.items())
     return f'<div class="toolbar {theme_class}">{tools}</div>'
 
@@ -110,7 +119,7 @@ def sizes_table():
     head = "".join(f"<th>{s} px</th>" for s in sizes)
     rows = "".join(
         f'<tr><td>{label}</td>'
-        + "".join(f'<td class="light-cell"><img src="{name}.svg" width="{s}"></td>' for s in sizes)
+        + "".join(f'<td class="light-cell"><img src="{icon_source(name)}" width="{s}"></td>' for s in sizes)
         + "</tr>"
         for name, (label, _) in VIEW_ICONS.items()
     )
@@ -129,13 +138,11 @@ def preview():
 '''
 
 
-def main(out_dir):
-    out = Path(out_dir)
-    out.mkdir(parents=True, exist_ok=True)
-    for name, (_, body) in VIEW_ICONS.items():
-        (out / f"{name}.svg").write_text(icon_svg(body), encoding="utf-8")
-    (out / "preview.html").write_text(preview(), encoding="utf-8")
+def main():
+    svgs = {name: icon_svg(body) for name, (_, body) in VIEW_ICONS.items()}
+    write_kind(ADDIN_ICONS, svgs, {name: (APP_STORE_ICON_WIDTH,) for name in svgs})
+    print(write_preview(PREVIEW, preview()))
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main()

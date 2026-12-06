@@ -1,10 +1,7 @@
 """The bsFusion logo artwork (the isometric machine, in Polos AB's style) and its preview page.
 
-    python logo_artwork.py <folder>     writes preview.html (the chosen set, in use) into <folder>
+    python logo_artwork.py     writes the logo preview (the chosen set, in use) into .temp/brand
 """
-import sys
-from pathlib import Path
-
 INK = "#1a1a1a"
 SLATE = "#263238"
 SLATE_LIGHT = "#37474f"
@@ -127,9 +124,14 @@ h2 {{ margin: 0 0 4px; font-size: 18px; }} p {{ margin: 0 0 12px; color: #555; }
 '''
 
 
-def main(out_dir):
-    (Path(out_dir) / "preview.html").write_text(preview(), encoding="utf-8")
+LOGO_PREVIEW = "logo-preview.html"
+
+
+def main():
+    from brand_output import write_preview
+
+    print(write_preview(LOGO_PREVIEW, preview()))
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main()
