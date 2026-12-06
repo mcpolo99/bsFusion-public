@@ -8,15 +8,16 @@ the scripts here, compressed (SVG numbers rounded, PNGs as palette PNGs); none i
     python scripts/brand/addin_icons.py
     python scripts/brand/logo_artwork.py
 
+Every image is an SVG. A PNG is made only where its consumer takes no SVG: the iOS home-screen icon and the Autodesk
+App Store listing. A file's size is in its name (`icon-64.svg`, `apple-touch-icon-180.png`).
+
 | Script | Writes |
 |---|---|
-| `export_logos.py` | The site's own images, committed: `assets/images/brand/icon/icon.svg` (site header), `assets/images/brand/favicon/` (favicon.svg, favicon.ico, apple-touch-icon.png). The full set into `build/brand/` (git-ignored): `logo/`, `icon/`, `favicon/` |
-| `addin_icons.py` | The add-in's view icons into `build/brand/addin-icons/` (git-ignored), and their preview |
+| `export_logos.py` | Committed, the site's own images: `assets/images/brand/icon/icon-64.svg` (site header), `assets/images/brand/favicon/favicon-16.svg`, `apple-touch-icon-180.png`. Into `build/brand/` (git-ignored): `logo/<name>.svg`, `icon/icon-64.svg`, `icon/icon-lineart-64.svg`, `icon/icon-120.png` (App Store) |
+| `addin_icons.py` | Into `build/brand/addin-icons/` (git-ignored): `<View>.svg` and `<View>-256.png` (App Store); the preview |
 | `logo_artwork.py` | The artwork itself (the machine, the icon variants), and the logo preview |
 | `brand_output.py` | Where the images go and how they are compressed (shared by the scripts) |
 
-Each kind in `build/brand/<kind>/` has `svg/` and one folder per PNG width (for example `icon/512/icon.png`,
-`addin-icons/256/Report.png` for the Autodesk App Store listing). Previews go to `.temp/brand/` (git-ignored); they are
-never committed.
+Previews go to `.temp/brand/` (git-ignored); they are never committed.
 
 Nunito (SIL Open Font License): https://github.com/google/fonts/tree/main/ofl/nunito
