@@ -1,0 +1,4 @@
+{%- comment -%} A price excluding VAT (include.eur, whole EUR), shown including the tester terms' VAT, to the cent. {%- endcomment -%}
+{%- assign vat_factor = site.data.tester-terms.terms.vat_percent | plus: 100 -%}
+{%- assign price_cents = include.eur | times: vat_factor -%}
+{{ price_cents | divided_by: 100 }}.{{ price_cents | modulo: 100 | prepend: '0' | slice: -2, 2 }}
