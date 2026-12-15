@@ -5,6 +5,8 @@ main:
     url: /support/
   - title: Changelog
     url: /changelog/
+  - title: Beta
+    url: /beta/
   - title: Issue rules
     url: /issue-rules/
   - title: Legal
