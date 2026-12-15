@@ -53,4 +53,67 @@
     height: 32px;
     margin: 0;
   }
+  /* Changelog pages: each release and each of its groups a collapsible section, each entry one line (_includes/footer/custom.html). */
+  .changelog-release {
+    margin: 0 0 0.5rem;
+    border: 1px solid rgba(127, 127, 127, 0.3);
+    border-radius: 4px;
+  }
+  .changelog-release > summary {
+    padding: 0.4rem 0.75rem;
+    cursor: pointer;
+  }
+  .changelog-release > summary h2 {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 1em;
+  }
+  .changelog-count {
+    margin-left: 0.5rem;
+    font-size: 0.75em;
+    opacity: 0.7;
+  }
+  .changelog-release__body {
+    padding: 0 0.75rem 0.5rem;
+  }
+  .changelog-group > summary {
+    margin: 0.5rem 0 0.25rem;
+    cursor: pointer;
+  }
+  .changelog-group > summary h3 {
+    display: inline;
+    margin: 0;
+    font-size: 0.75em;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .changelog-page .page__content ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.7em;
+  }
+  .changelog-page .page__content li {
+    display: grid;
+    grid-template-columns: 3.5rem 1fr;
+    margin: 0;
+    padding: 0.05rem 0;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.15);
+    line-height: 1.35;
+    cursor: pointer;
+  }
+  .changelog-entry__ref {
+    font-family: monospace;
+    opacity: 0.7;
+  }
+  .changelog-entry__text {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .changelog-entry--expanded .changelog-entry__text {
+    white-space: normal;
+  }
 </style>
