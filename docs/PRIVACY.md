@@ -8,11 +8,52 @@ Polos AB (organization number 559507-8485, Sandbacksgatan 2, 553 12 Jönköping,
 
 ## The add-in
 
-**What stays on your computer.** bsFusion keeps its own data on the computer it runs on, in your user folder (`%APPDATA%\bsFusion`): its settings, its log files, the machines you import (from your machine backups) and their tool and machine data. bsFusion also writes into Autodesk Fusion's own local folders (its post processor library and its CAM machine folder) and into your machine controller's data on the same computer, when you ask it to. None of this is sent to Polos AB.
+### What stays on your computer
 
-**What is sent.** Once the license check is in use (see below), bsFusion sends one request when it starts: your Autodesk user ID (an internal ID from Fusion, not your name or email) and bsFusion's app ID, to the Autodesk App Store's entitlement service, to check that you have a valid license. The result is kept on your computer so bsFusion also works offline for a while. bsFusion sends nothing else: no usage statistics, no crash reports, no files, no machine data.
+bsFusion keeps its own data in your user folder, `%APPDATA%\bsFusion` (you can move it in Settings):
 
-**Fusion and Autodesk.** What you make in Fusion with bsFusion (setups, tool libraries, machines, documents) is stored by Fusion as Fusion stores all your work, under [Autodesk's privacy statement](https://www.autodesk.com/company/legal-notices-trademarks/privacy-statement). Polos AB has no access to it.
+| Data | What it holds |
+|---|---|
+| Settings (`settings.json`) | Your choices and the folders bsFusion uses. It also records that you accepted the terms and the report agreement: the version, the time, and your Autodesk user ID (an internal ID from Fusion, not your name or email). |
+| License state | When the license was last confirmed, so bsFusion keeps working offline. No user ID. |
+| Log files (`logs`) | One file per Fusion start, at most 30 kept (1 MB each); older ones are deleted. They record what bsFusion did and any errors. They can contain file paths on your computer (which can include your Windows user name), machine IDs and serial numbers, setup names and tool data. Errors only, unless you raise the log level in Settings. |
+| Machines (`machines`, `sources`, `cache`) | The machines you import from your machine backups: their tool and machine data. |
+| Import logs (`imports`) | What each import brought in, kept and skipped. |
+| The last posted program | The last program bsFusion posted, kept so you can include it in a report. |
+| Machine database recording | Off by default. When you turn it on, every change in your machine controller's database is recorded to a file in `logs` (pruned like the logs) while the controller runs, to diagnose a problem. |
+
+bsFusion also writes, when you ask it to, into:
+
+- **Autodesk Fusion's own local folders**: its post processor library (the bsFusion post) and its CAM machine folder (your machines), and Fusion's tool and machine libraries.
+- **Your Fusion projects**: bsFusion creates the projects "Assets" and "bsFusion-samples" in your own Fusion hub and saves the tool, machine and sample documents it makes there. It also keeps its settings for a design (the worktable layout, program and post settings, origins) inside that design. Fusion stores these as it stores all your work (see "Fusion and Autodesk").
+- **Your machine controller's data** on the same computer (its tool and machine data), through the running controller or, when it is not running, its data files.
+- **Your programs folder** (`Documents\bsFusion programs` by default) when you export a program, and temporary folders while it posts a program.
+
+None of this is sent to Polos AB.
+
+### Reports
+
+When you create a report for support, bsFusion builds a zip file with the day's log files, the machine's files, the last posted program and the add-in's version, and saves it where you choose. bsFusion does not send it anywhere: you decide whether and to whom you send it. Read it before you send it - it can contain serial numbers and file paths.
+
+### What is sent
+
+bsFusion sends one request each time it starts: your Autodesk user ID and bsFusion's app ID, to the Autodesk App Store's entitlement service, to check that you have a valid license. The result is kept on your computer so bsFusion works offline for up to 14 days. bsFusion sends nothing else: no usage statistics, no crash reports, no files, no machine data. Its windows load no content from the internet.
+
+The test versions' installers (not the App Store version) download Microsoft's .NET Desktop Runtime from Microsoft when it is missing on the computer.
+
+### Fusion and Autodesk
+
+What you make in Fusion with bsFusion (setups, tool libraries, machines, documents, the projects above) is stored by Fusion as Fusion stores all your work, under [Autodesk's privacy statement](https://www.autodesk.com/company/legal-notices-trademarks/privacy-statement). Polos AB has no access to it.
+
+### Removing it
+
+Uninstalling bsFusion removes the add-in's program files. Your data stays until you delete it:
+
+- `%APPDATA%\bsFusion` - settings, logs, machines, imports, the license state;
+- the bsFusion post and machines in Fusion's post library and CAM machine folder, and the bsFusion tool and machine libraries in Fusion;
+- the "Assets" and "bsFusion-samples" projects in your Fusion hub;
+- programs you exported to `Documents\bsFusion programs`;
+- reports you saved.
 
 ## Buying bsFusion
 
@@ -28,8 +69,8 @@ The website sets no cookies and uses no analytics, advertising or tracking. If y
 
 ## Support
 
-- **GitHub issues and discussions** are public. What you post there can be read by anyone and is kept by GitHub under its privacy statement. Never post machine backups, serial numbers, customer or company data there.
-- **Email to support@polosab.com** is received in Microsoft 365, under [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement). It is used only to answer you. Files you send (for example a machine backup to build a machine model on request) are used only for that request.
+- **GitHub issues and discussions** are public. What you post there can be read by anyone and is kept by GitHub under its privacy statement. Never post machine backups, serial numbers, customer or company data there - nor a bsFusion report.
+- **Email to support@polosab.com** is received in Microsoft 365, under [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement). It is used only to answer you. Files you send (for example a report, or a machine backup to build a machine model on request) are used only for that request.
 
 ## Third parties
 
@@ -46,7 +87,8 @@ Under the GDPR, Polos AB processes the data above because it is needed to delive
 | Purchase and payment records | As long as Swedish bookkeeping law requires (7 years) |
 | License and subscription data | While the license or subscription runs, then 12 months |
 | Support emails and files sent to support | Until the request is solved, then up to 12 months; machine backups are deleted when the requested model is delivered |
-| Data on your own computer | Until you delete it: uninstalling bsFusion and deleting `%APPDATA%\bsFusion` removes it |
+| bsFusion's log files on your computer | The newest 30 files; older ones are deleted automatically |
+| Other data on your computer and in your Fusion hub | Until you delete it (see "Removing it") |
 
 ## Your rights
 
@@ -56,4 +98,4 @@ You can also complain to the Swedish data protection authority, [IMY (Integritet
 
 ## Changes
 
-Polos AB may update this policy. The current version is always at [bsfusion.docs.polosab.com/privacy](https://bsfusion.docs.polosab.com/privacy/). A change that affects how bsFusion handles your data is also announced in the [changelog](CHANGELOG.md).
+Polos AB may update this policy. The current version is always at [bsfusion.docs.polosab.com/privacy](https://bsfusion.docs.polosab.com/privacy/). A change that affects how bsFusion handles your data is also announced in the [changelog](/changelog/).

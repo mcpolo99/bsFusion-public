@@ -180,6 +180,18 @@ Because the Software is distributed internationally, mandatory consumer- or busi
 - **Language.** This Agreement is written in English; any translation is for convenience only and the English version prevails unless mandatory local law requires otherwise.
 - **Relationship.** The parties are independent contractors; this Agreement creates no partnership, agency or employment relationship.
 
+## 19a. Copyright notices
+
+If you believe that any material or content in the Software, its documentation or the bsFusion website infringes a copyright you own or are authorized to represent, you may send a written infringement notice to the Licensor at support@polosab.com or to the postal address in section 20. To allow the Licensor to act on it, the notice must include:
+
+- **a)** a description of the copyrighted work you claim is infringed, and of the material you claim infringes it, in enough detail for the Licensor to locate it;
+- **b)** your name and contact information, including your postal address, telephone number and email address;
+- **c)** a statement that you believe in good faith that the use of the material is not authorized by the copyright owner, its agent or the law;
+- **d)** a statement that the information in the notice is accurate and that you are the copyright owner or are authorized to act on the owner's behalf; and
+- **e)** your physical or electronic signature.
+
+The Licensor reviews each complete notice, may remove or disable access to the material concerned, and may contact you or the party responsible for the material. A notice that does not include the information above may not be acted on. Knowingly misrepresenting that material infringes a copyright may make you liable for the resulting damages.
+
 ## 20. Contact
 
 Polos AB · Sandbacksgatan 2, 553 12 Jönköping, Sweden · [support@polosab.com](mailto:support@polosab.com) · [bsfusion.docs.polosab.com](https://bsfusion.docs.polosab.com)

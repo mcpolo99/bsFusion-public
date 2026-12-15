@@ -20,3 +20,7 @@ intro:
 ---
 
 {% include feature_row id="intro" type="center" %}
+
+<video controls preload="metadata" playsinline style="display: block; width: 100%; max-width: 1280px; margin: 2em auto;">
+  <source src="https://media.polosab.com/end-to-end.mp4" type="video/mp4">
+</video>
