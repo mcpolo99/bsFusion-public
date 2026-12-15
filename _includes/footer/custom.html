@@ -29,3 +29,54 @@
     searchToggle.parentNode.insertBefore(schemeToggle, searchToggle);
   })();
 </script>
+<!-- Changelog pages: each release (h2) and each of its groups (h3: Added, Fixed) folds into a collapsible section,
+     only the newest release and its first group open; each entry is one line, its issue reference in its own
+     column, a click shows the whole entry. -->
+<script>
+  (function () {
+    var changelogContent = document.querySelector('.changelog-page .page__content');
+    if (!changelogContent) return;
+    var ISSUE_REFERENCE = /^(#\d+)\s+/;
+
+    function splitEntry(entry) {
+      var match = entry.innerHTML.match(ISSUE_REFERENCE);
+      var reference = match ? match[1] : '';
+      var text = match ? entry.innerHTML.slice(match[0].length) : entry.innerHTML;
+      entry.innerHTML = '<span class="changelog-entry__ref">' + reference + '</span>' +
+        '<span class="changelog-entry__text">' + text + '</span>';
+      entry.title = entry.textContent;
+      entry.addEventListener('click', function () {
+        entry.classList.toggle('changelog-entry--expanded');
+      });
+    }
+
+    // Folds a heading and everything after it, up to the next heading of the same level, into a <details>.
+    function foldSection(heading, sectionClass, isOpen) {
+      var section = document.createElement('details');
+      section.className = sectionClass;
+      section.open = isOpen;
+      var summary = document.createElement('summary');
+      var body = document.createElement('div');
+      body.className = sectionClass + '__body';
+      while (heading.nextSibling && heading.nextSibling.nodeName !== heading.nodeName) {
+        body.appendChild(heading.nextSibling);
+      }
+      heading.parentNode.insertBefore(section, heading);
+      summary.appendChild(heading);
+      summary.insertAdjacentHTML('beforeend',
+        '<span class="changelog-count">' + body.querySelectorAll('li').length + '</span>');
+      section.appendChild(summary);
+      section.appendChild(body);
+      return body;
+    }
+
+    changelogContent.querySelectorAll('li').forEach(splitEntry);
+    Array.prototype.slice.call(changelogContent.querySelectorAll('h2')).forEach(function (releaseHeading, releaseIndex) {
+      var isNewestRelease = releaseIndex === 0;
+      var releaseBody = foldSection(releaseHeading, 'changelog-release', isNewestRelease);
+      Array.prototype.slice.call(releaseBody.querySelectorAll('h3')).forEach(function (groupHeading, groupIndex) {
+        foldSection(groupHeading, 'changelog-group', isNewestRelease && groupIndex === 0);
+      });
+    });
+  })();
+</script>
