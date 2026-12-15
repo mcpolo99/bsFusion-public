@@ -1,0 +1,291 @@
+---
+title: Add-in changelog
+permalink: /changelog/addin/
+---
+
+## [0.1.0] - 2026-12-08 (bundled post v0.1.0)
+
+### Added
+
+- #1623 import bSolid Program (runnable): parse .bSolid, build in Fusion, export .f3d, auto-add to library
+- #1572 the Fusion-posted ISO omits the worktable carriage + pod/counter-shape placements that bSolid emits
+- #1536 add the LFC tool shape type to the tool-library morphology builder
+- #1452 settings: a Backup function that writes the current machine's data as a .bBack-equivalent backup
+- #1423 ship default sample programs with the add-in install - seeded into the library
+- #1439 Report: include the actual posted ISO + dump .cnc in the support bundle
+- #1326 feature: a Report button that zips the program, its posted files, the machine file and the day's logs
+- #1308 feature: a 5-axis sawing sample - one operation sawing several selected faces
+- #1311 feature: one place for every status, notification and progress message
+- #1298 feature: the add-in builds its 3D library on the user's PC from the bSuite install
+- #1128 tool morphology: LFC Shape full geometry (upper/lower chamfer, plate radii)
+- #1122 per-operation collision gating: only the collided operation is refused, clean operations still post
+- #1125 tool morphology: a 'from a drawing' body kind
+- #1070 Report integrated features off for a third-party machine (not errors), surface the import prerequisite
+- #1005 tool library: a tool built from bodies in Fusion - a coupling (cone), then a stack of bodies, each one by its kind or from a drawing; the assembled tool measured for the tool's settings (length, diameter, later control points)
+- #991 add-in: an About view - version, disclaimer, privacy policy and support links
+- #1036 simulate/post: block machine output when the simulation detects a collision - no runnable code for a collided operation (safety gating)
+- #1000 add-in: the terms acceptance form - forced before any feature opens the first time, business confirmation, stored with the terms' version
+- #1069 Simulate Run posts plain for a third-party machine and runs it on the engine
+- #1006 machine model: a simulated model of simple geometry when no 3D models are available - built from the backup's XML and d_xnc data, so the add-in works fully without the 3D library
+- #1009 add-in: the bsFusion logo and icons from the brand set - toolbar and palette icons, the About view, the App Store icon
+- #1013 add-in: the bsFusion brand - the view icons and the palettes' color theme
+- #903 machine data view: tables shown vertically (one field per row) and sortable by clicking the header - original or alphabetical order
+- #971 tool library: cones and holders as their own drawings - a default library set in Assets/CAMTools/general, never part of a tool's drawing
+- #972 tool library: a tool's sketch dimension that is XNC's (cutting diameter, length) written to the machine's XNC data on take-back
+- #904 tool library: 'tool from sketch' opens the current tool as an editable, dimensioned sketch - its dimensions driving the tool library's; a tool sketch builder run on a backup's import
+- #885 worktable: its type from the machine data - SA, FPS, EPS, XPS - each as it works (research first)
+- #907 tool library: a 2D view of the tool with its dimensions, beside the 3D view
+- #951 tool library: the tools tooled up in the machine seen in Fusion's tool selector - the machine's Fusion tool library kept in step with the controller's tooling (magazine position or spindle), live
+- #915 simulate: an Export ISO command in the Simulate view - the program saved to a program output folder (settings), not through Fusion's Post Process dialog
+- #892 XNC startup: know how far it is - monitor its startup sequence (processes spawned, windows, files, ports) to show real progress
+- #894 import: a backup's import shows real progress - surveyed first, then worked through with a progress bar in the view; Fusion stays usable, the add-in's views locked
+- #891 add-in UI: a long-running button greyed out while it runs, with progress shown and a notification when done
+- #895 settings: one selected machine, the add-in's global state - every view, setup and post uses it, told the moment it changes; a restore selects the machine it restored; other machine folders ignored
+- #828 simulate: the ISO lines a panel under the player, across the window - the executing line pinned, the lines run so far scrollable under it
+- #517 auto place: cups clear of every cut that reaches below the stock - from the toolpaths against the meshes
+- #663 simulate: the GPU cut for tools along no face's axis (5-axis tilted tools, blades)
+- #618 simulate: collisions with the part's non-machinable bodies - and non-machinable against machinable
+- #787 library: a tool's or a special cone's shape from a drawing - its centerline profile in a Fusion document, turned into the tool
+- #382 worktable / post: an execution's movement X / Y / Z, mirror X / Y and rotation Z / X / Y (bSolid's Parameter execution n)
+- #439 machine data: a view to browse the tables RTDB publishes
+- #720 tooling: tooling configurations - save a machine's tool setup by name, switch between them fast, export and import
+- #774 add-in: user documentation shipped with the add-in - built from its own folder (MkDocs), F1 in any view opens it in a standalone docs window
+- #716 add-in: the post per machine - ours or the Biesse original post (external/biesse-original-postprocessor)
+- #728 library: tool holders (cones) as global library items - HSK F63 and the like defined once, every tool and machine using them
+- #770 simulate: Run renamed Post Process, Regenerate removed, an icon player bar (\<< < || |> > >>) with a square Stop - it stops the playback and the run on the XNC engine
+- #704 settings: Post processing - the post's settings for every machine and each machine's own, in the post's groups
+- #709 worktable: the program's parameter box per document in Worktable tooling - clamping, bars, cushions, stops row, surfacing, labeling
+- #708 simulate: a setup's own post settings - a gear opening a side panel
+- #707 settings: Post processing a sub tab of Settings
+- #697 tooling: Machine tooling's toolbar icon a tool holder, not the Tool library's tool
+- #685 tooling: the Tool library as clean as Fusion's - its layout and look, each tool in 3D
+- #683 tooling: the add-in's own tool library editor - Fusion's tool library as its store, Fusion's calls for a tool's core parts, every machine setting ours
+- #681 tooling: machine tool parameters on the Fusion tool - piercing for drills, descent / feed / lead-in / rotation speeds with min/max limits
+- #354 tooling view: define a new tool (a PUNTA record) - e.g. the ball end mill for Multi-Axis Finishing / Geodesic
+- #477 simulate: clamps clamp - their clamping axes, the part held
+- #651 post: machine-specific post settings - the per-machine list bSolid keeps (Advanced)
+- #656 simulate: the side bar's Spindles list - not needed during a run, and the side bar does not scroll (the messages out of sight)
+- #661 simulate: prefer GPU / prefer CPU - a global setting for drawing and computing, the meter showing both
+- #659 simulate: the panel's cut computed on the GPU - a depth field (dexels) the tools are drawn into
+- #644 post: machine-specific post settings - the multi-centre / multi-head least carriage distance
+- #635 post: both drill heads at once - the two Y carriages drilling the same X (Rover B FT centres 5 and 6)
+- #640 simulate: open an ISO file and run it on the engine (a program from another source)
+- #633 post: multi-spindle drilling - a drill head's spindles drill many holes per plunge (ST1="1,2,3" T=1,2,3)
+- #628 simulate: a rendering settings gear - live edits of the cut and render tolerances
+- #621 simulate: at least 30 fps always, with full rendering - the cut computed off the page (worker, keyframes), an FPS meter
+- #412 simulate: collision checks - tool or holder against machine bodies, fixtures (jigs, pods) and the part's non-machinable bodies; non-machinable against machinable
+- #613 machine tooling: a tool on a spindle that has a home holder - its home shows it, greyed out much more than normal
+- #611 machine tooling / simulate: an aggregate's own tool drawn on its sub-spindle (SOFT_CUTTER_PRO: SLIP)
+- #247 Simulator: draw a mounted aggregate (SOFT_CUTTER_PRO on TP1) from the library, not a red mark
+- #603 worktable tooling: CFT supports - a normal Rover's pods made a flat table (CFTSupports placed on the pods)
+- #588 worktable tooling on a nesting machine: jigs placed anywhere on the flat table (on its spoilboard)
+- #593 post: the Biesse original post - bSolid's RovMulticenter post rebuilt as a Fusion post, its own repository (external/biesse-original-postprocessor)
+- #583 machines: nesting machines (a fixed table, no movable worktables) - the table's thickness, the spoilboard, as the default, not a 74 jig
+- #565 machines: multi machine mode - d_xnc\_<machine> folders next to the authoritative d_xnc, a machine switch swaps them (XNC stopped first when it runs)
+- #569 simulate: the side bar resizable
+- #554 worktable tooling: quantity and 'enabled on this machine' in the same popup as the colors
+- #557 simulate: no run on opening the view - a button bar: play, pause, rerun simulation, regenerate (Fusion regenerate toolpaths, then repost), with progress
+- #538 fixtures: an operation's own tool axis (3+2 per operation, one setup)
+- #535 XNC tooling synced in real time in virtual (office) mode too - the post checks the magazines against the running XNC
+- #529 views open at once - their data loaded in the background
+- #521 library parts coloured by configurable colours - one colour per part of each fixture, set by its gear
+- #222 Fusion side: no Biesse machine model built into each document - Fusion simulation shows the tool movement only
+- #515 worktable tooling: Delete on a selected pod takes its jig off
+- #516 worktable tooling: jigs enabled per machine in the jig library - the quantity field on each card, no wrongly greyed-out jigs
+- #512 worktable tooling: auto placement settings window - general, worktables (X) and carriages (Y) limits from XNC
+- #478 worktable tooling: how many of each jig the machine has - auto place never uses more
+- #479 worktable tooling: the jig library and the side panel resizable
+- #475 machine tooling: changes kept until saved - Save to XNC, Reload from XNC
+- #472 machine tooling: the view turned along the picked tool, a little from above
+- #471 machine tooling: a smooth focus - slide to a picked place, a small move when it is near
+- #466 worktable: named Worktable tooling
+- #465 3D views: Esc clears every selection
+- #464 machine tooling: Delete on a picked tool asks to take it out
+- #460 machine tooling: the picked magazine, spindle or holder framed in the view, everything else faded
+- #459 machine tooling: the picked tool stronger as a whole, the same tool elsewhere in another shade
+- #456 3D views: the picked holder, magazine or spindle in focus, the rest see-through
+- #448 tooling: a tool drawn as bSolid does - its cutting part apart from its shank
+- #441 toolbar: remove Machine mode, Import and Rebuild machine model buttons
+- #435 worktable: auto place keeps pods within their axes' reach
+- #404 machines: switching XNC to another machine model swaps the d_xnc folder - stop XNC, d_xnc renamed d_xnc\_<its model>, d_xnc\_<model> renamed d_xnc, start
+- #397 tooling: Machine tooling layout as bSolid's - the machine on top, its spindles and magazines listed beside it, the tool library below as a gallery of tool pictures, the picked tool's preview and data
+- #415 worktable: Auto place settings - gap between jigs, least distance from a jig's edge to the panel's edge; global, reached from the Worktable next to Auto place
+- #403 simulate: the workpiece and its material removal - the panel (stock) on the table, cut away as the tools pass
+- #402 add-in: views follow the document - Simulate posts and runs the program again when its setup changed, the views read their data again when the window gets focus after a CAD / CAM change
+- #400 settings: XNC start / stop control - the engine's state and Start / Stop buttons in Settings, as bSolid's
+- #371 simulator: a menu / toolbar with the XNC engine commands - restart the engine, and the simulator's actions in dropdown menus
+- #396 3D views: display style - solid, see-through, wireframe - in every 3D view (Worktable, Machine tooling, Simulate); tool bodies solid
+- #392 add-in: one window with tabs - Worktable, Machine tooling, Simulate, Settings open as tabs of the add-in's shell window
+- #366 add-in: Machine tooling view - redesign: tool library scroll list, 3D preview of the selected tool, machine view of the magazines and spindles to tool it on
+- #231 piece executions: a part's placements as active, selectable settings (origin, reference corner, movement, mirror, rotation), the post writes each - not driven by the origin
+- #369 worktable: table tooling UX is not usable - redesign
+- #350 add-in: installed on machine - refuse a post when the machine data changed since its import (re-import it, or read it fresh)
+- #236 Machine tooling view: tool / untool magazines' tool holders and spindles, synced with XNC
+- #343 plugin: global setting 'installed on machine' - connected to the real XNC (never start / restart it, always read fresh data) vs virtual
+- #344 post + add-in: the post's errors and warnings in a message log - Fusion's NC program keeps no log of a failed post
+- #270 post: one NC program with several setups
+- #269 post: thread milling and circular pocket cycles on routers
+- #268 post: tapping, reaming and boring cycles (drill spindles and routers)
+- #266 post: coolant modes as the machine's air functions
+- #267 post: Manual NC and pass-through (onPassThrough, onComment, onParameter)
+- #265 post: program stop and optional stop (onCommand)
+- #264 post: dwell (onDwell) on router heads and in drilling cycles
+- #322 import: a shaped router tool (LfcShape / Geo cutter in the bSolid library) is a Fusion form mill with its mesh outline
+- #320 import: router tools get their Fusion type and geometry from their shape (chamfer / V-bit, form, ball), not all flat end mills
+- #200 post: real arcs (G2 / G3, helical) instead of linearized segments
+- #207 post option: controller radius compensation (G41 / G42 on the part edge)
+- #191 external simulator: the full machine with worktable, jigs and every origin, outside Fusion
+- #196 worktable: the part's origin(s) set in the Worktable window, several origins per part, not Fusion's part position
+- #120 complete tools with holder cone in Fusion
+- #41 Import measured tool data from the runtime tool database
+- #132 tool holders along the magazine chain path
+- #198 post: 3+2 from a tilted setup orientation (saw blade, side milling, angled planes) for a flat panel
+- #194 parts library: Biesse catalogue parts (jigs, clampers, supports, aggregates) as DXF + STL
+- #185 horizontal drilling without 5-axis: the add-in hands the model's side holes to the post
+- #183 post: program properties from the controller's parameter box (CONFPAR)
+- #170 add-in: draggable worktable view per setup
+- #169 post: worktable bar and pod positions in the program
+- #164 add-in: simulation head per setup (5-axis head for tilted operations)
+- #159 add-in: place a setup on any machine origin
+- #158 post: program X/Y from the active origin's corner
+- #141 automate Set Up Machine Model
+- #113 build the machine model in Fusion and link it to the machine
+- #91 post chooses the spindle per operation, user can force one
+- #83 per-operation Biesse parameters
+- #80 import drills and saw blades into the Fusion tool library
+- #79 saw cuts with blade aggregate and 5-axis head
+- #76 vertical drilling on drill-block spindles
+- #25 Post 3-axis contour translation
+
+### Fixed
+
+- #1632 restore backup (overwrite all) does not switch the active machine / replace d_xnc - tooling then errors on the stale machine
+- #1586 deleting a machine imported to a CUSTOM folder path does not remove its d_xnc folder
+- #1547 tool-library tool editor: entering Edit opens a dedicated sub-view (left 2D/3D, right values) + the missing editor parts
+- #1540 Tool library: flute length shows -2 mm for the CAT tools
+- #1556 report bundle is named no-machine even when machine-data is captured - misleading; name it the active machine
+- #1560 deleting a machine not running the XNC from Settings does not delete its d_xnc\_\* folder
+- #1571 drill-spindle selection must reject spindles not usable on this machine instead of emitting them and crashing
+- #1564 simulation renders machine tooling at very wrong offsets - tools far from their correct positions
+- #1555 post/simulation uses the WRONG tool-spindle - selecting one tool posts/simulates a different tool
+- #1533 rename the tool-library 'machine' tab to 'morphology'
+- #1531 tool library build-tool is broken and not async; the tool should render live as bodies are added (no build-tool button)
+- #1512 an error dialog on opening any design-only document (repoint runs without a CAM product)
+- #1499 add-in does not recognize bsFusion-original.cps as its own post - integrated features wrongly off
+- #1502 imported machines show Polos AB <machine> in the library, not the factual Biesse <machine>
+- #1421 a dense drilling operation's machining plan exceeds Fusion's 131072 post-property limit, so it cannot post
+- #1400 import: the end-of-restore Fusion redraw (12-machine view reload) holds the UI ~15s
+- #1300 fix: importing a backup locks Fusion for the whole import
+- #1392 post: the 5-axis saw macro (GPRELAMA5AX) is emitted only for the first of several blade positions
+- #1344 fix: Simulate draws the Rover B FT incompletely - parts of the machine missing
+- #1343 fix: Simulate stuck loading - NaN in a machine's axis data broke the page's JSON
+- #1338 fix: a page call's reply dropped when it comes before the call knows it is pending - Simulate stuck loading
+- #1336 fix: Build assembly fails on a document Fusion cannot list yet in Assets/Machines
+- #1334 fix: open views not reloaded after a restore - Simulate stuck on 'Loading the machine ...'
+- #1329 fix: an Add restore never stops a running XNC - only Replace all may
+- #1304 fix: XNC start-up after a restore gets stuck on step 5
+- #1328 fix: Settings keeps showing a machine in d_xnc after bSolid restored another machine there
+- #1309 fix: the Worktable's tooling empty until an import - a Rebuild 3D library button in Settings
+- #1111 CompleteTools: library tools dropped from the restored library (KeyError on tool id)
+- #914 post: 'Multiple setups with different WCS settings have been selected' stops the post - find why, post one setup per program
+- #902 machine data view: text black on a dark background - unreadable
+- #879 import: the restore does not build the machine we need inside Fusion - the Fusion machine is a plain one (axes, heads, spindles), without the 3D model the restore builds
+- #1003 tool library: a tool's sketch drives the tool library by itself - a saved change of its named dimensions taken back at once, no 'Shape from sketch' step
+- #976 tool library: a changed tool sketch never shows in the tool library - and the tool's 2D drawing a half section (half in cut)
+- #977 tool library: a tool's rotation direction not imported - every Fusion tool clockwise, XNC's counterclockwise tools (PUNTA SROT 2) too
+- #974 tool library: the tool's 2D drawing scales to its window - not a fixed size
+- #969 worktable: pressing 'Worktable tooling' freezes Fusion until the view is on screen - no command may lock the application or interrupt the user's work
+- #883 library: a tool whose bodies fill its useful length gets no holder ('no room for a cone') - the tool's values are what they are: its length is where the user wants the TCP
+- #962 worktable tooling: the move and rotation controls move the part on the table as they are set - what an execution's movement / mirror / rotation does is seen, not only written
+- #963 simulate / post: 'machining plan could not be made (3 : Failed to evaluate expression.)' - a plan text with an apostrophe refused by Fusion's string property (regression of #922)
+- #906 worktable tooling: no pods shown on an FPS, EPS or SA machine
+- #913 post: origins (PORI) still set in the final post step - they must come automatically from Worktable tooling, as a multi-select there
+- #912 post: a global hood step is still posted - the hood position is per operation only
+- #922 simulate / post: not using the machine's active configuration - tool reach decided from another tooling (silent fallback to the import's copy)
+- #924 post: sometimes the wrong machine tool - a Fusion tool mapped by its number alone (2D Contour1's Ø20 flat posted as MIS_UT, a tool of another machine)
+- #919 fusion machine: posting with 'Use machine configuration' on fails - Fusion cannot write the add-in's machine definition (stops at machine-v2, no post run)
+- #889 worktable: all worktable data from the PIANIMOB table - the built model fails to place the pods on the actual worktables
+- #861 import: the backup preview complains about bSolid and bPart files - they are to be ignored fully, never reported
+- #864 import: a backup's tools get no meshes - also from a backup that holds the tools' meshes and drawings
+- #860 settings: XNC's status, Start, Stop and Restart fail - status() missing 1 required positional argument: 'settings'
+- #873 import: restoring a backup does not leave Fusion ready to run - every machine it brings still needs Import tools and Build model by hand
+- #840 data: the add-in's settings.json out of its install folder - an App Store update replaces the bundle, and the user's settings with it
+- #832 simulate: Stop leaves the progress bar spinning forever - XNC's answer to the stop never ends it
+- #826 post: after a fresh reinstall the setup does not post - TextFile cannot be constructed in onOpen
+- #797 settings: a post setting changed in Settings never reaches an existing document - its setup's copy of the Fusion machine keeps the old values, the post plans with them
+- #654 simulate: faint seam lines where the cut's tiles meet on the panel top
+- #760 settings: the hood position is an operation's setting, not the post's - out of the global post processor settings
+- #730 tooling: a tool added anywhere never syncs - a tool added in Fusion's tool library or the add-in's Tool library does not reach Machine tooling, XNC or the machine model
+- #727 tooling: FORA4_TP1 made for TP1 without an HSK cone - a bare drill shank in an HSK magazine and spindle
+- #785 library: the Tool library's 3D view is glossy, reflective and oddly lit - a flat technical look wanted
+- #783 library: a tool's cone drawn upside down and misshapen in the Tool library - the cone's mesh read with its spindle end taken for its tool end
+- #726 tooling: a tool's fitting decides where it may go - an HSK cone tool only in a router (HSK) spindle or its magazine, a drill-head drill (shank, F10) only on a drill-head spindle
+- #729 library: tool cones missing in the Tool library - the tools show and keep no cone
+- #769 add-in: every page call and command runs on Fusion's UI thread - the UI hangs and stutters while one runs; all work off the UI thread, the pages never wait
+- #773 simulate: Run freezes Fusion for a while - the toolpaths and the three post passes run on the UI thread before the engine's thread starts
+- #721 tooling: a drill without a holder refused on a second spindle - drill heads carry one drill on many spindles
+- #684 tooling: Machine tooling's panels resizable as every other view's
+- #655 simulate: tiles of the cut shown uncut during playback - right again only at the end or when a head passes again
+- #638 simulate: not every drill cuts the panel - the final result never shows (bs003 multi-spindle run)
+- #645 tools: the feeds and speeds from the machine (d_xnc PUNTA), Fusion always in step with the source of truth
+- #631 simulate: the settings gear next to Play and the playback speed
+- #627 simulate: a straight cut drawn drifting up to 1 mm - the panel's contour edge stepped where it starts and ends
+- #625 simulate / machine tooling: spindles placed by the controller's offsets - the Rover C's horizontal drills drawn 2 to 7 mm off along their axis (a 10 deep side hole cut 3.4)
+- #623 simulate: a drill removes nothing; the cut coarse - few sides to a tool's round, flat-shaded facets, odd edges on the final piece
+- #619 simulate: playback laggy since the true-geometry cut (#411) and the collision scan (#412)
+- #411 simulate: material removal hard to see - the cut shown clearly (true geometry: walls, hole sides, depth)
+- #598 simulate: a nesting machine's origin corners on the spoilboard's top, not at the model's origin points
+- #597 simulate: a nesting machine's spoilboard thickness read from the controller each time - a surfacing cycle mills it down
+- #595 simulate: a nesting machine's spoilboard drawn at the wrong height - its bottom belongs on the machine table's face
+- #590 machines: a setup of another machine than XNC runs - Simulate asks to switch; Worktable and Machine tooling read the setup's own machine folder
+- #571 worktable / post / simulate: thinner jigs or no jig - the panel's height wrong in the post or the panel floats in the simulation
+- #567 simulate: CU does not unload TP11 to the standing magazine - the tool stays in the spindle, is never taken by the arm, the arm spins in the air
+- #542 Fusion machine: 'Tool diameter is larger than the maximum diameter supported' for a 350 mm blade - Fusion checks the first head (TP1, 300)
+- #532 simulate: a chain magazine's holders drawn seats away from where the engine has them - the tool change picks from an empty holder
+- #527 simulate: dragging the playback backwards stutters - every step back cuts the panel again from the start
+- #522 worktable tooling: clamps cannot be dragged onto pods, and only one pod takes a jig with clamps
+- #496 views: a document without Manufacture crashes Worktable tooling and Simulate
+- #461 machine tooling: the magazines' lids shown
+- #455 machine tooling: a tool just placed hangs 18 mm low in its holder
+- #453 machine tooling: labels and devices listed as tools (LBL, P128CV3, ...)
+- #450 tooling: a tool's bodies its mesh lacks are not drawn (5352: no saw blade, no holder)
+- #437 tooling: tool cones placed wrong in their tool holders - the attachment point is off
+- #445 settings: the XNC status poll blocks Fusion 0.4 s every 15 s
+- #436 3D views: tool cones ignore the solid / see-through / wireframe display setting
+- #434 simulate: jigs and fixtures placed in Worktable tooling not visible in the simulation
+- #430 tooling: a tool's place shown by two numbers - the list says the controller's record (numext 11), the place panel the holder's position in its magazine (12)
+- #367 tool holders: 3D view still very wrong - the tools are not constructed correctly
+- #426 simulate: the machine loads slowly - its 203 meshes one by one through the add-in (base64), read them from their files as the Worktable does
+- #405 worktable: its library (jigs) takes 7 s to load
+- #414 worktable: Auto place lets a jig much larger than its pod stick out over the panel's edge - place by the jig's own size
+- #420 add-in window: maximize and Close up in the menu bar, not in the tab bar
+- #419 simulate: the worktable's stops do not move with the bars - their reference to the bar (parent axis) lost?
+- #416 3D views: a view cube click fits the view - everything in the window from that side, no Fit needed after it
+- #406 simulate: the XNC bridge opens a console window at every Simulate - run it hidden (no console host), or in-process
+- #408 3D views: the wheel zoom and pan stop working - each step barely moves the view (Simulate, Worktable, Machine tooling)
+- #394 tooling: Machine tooling - filter the tool list by the tools' filters (type, diameter), pan / orbit / zoom controls as the other views, a view cube
+- #390 add-in: a palette opened behind another one (Machine tooling under Simulate) - opening one hides the add-in's other palettes
+- #388 simulate: opening it with nothing selected fails ('Select the setup ... to simulate') - as the Worktable (#385): the first setup on a Biesse machine
+- #385 worktable: opening it with nothing selected fails ('Select the setup ...') - open on the last tooled piece, else the first setup on a Biesse machine
+- #378 post: the panel's height on the table from its jigs - the thickest jig on the table (none: on the pods), not the machine's standard jig height
+- #370 worktable / simulator: jigs drawn from their actual 3D models (.temp/machines/test-export-machine) - the corrected import is missing
+- #356 tool import: a bSolid ball body (b.Tool.BallBody) dropped - round-nose tools 7300 / 7400 become flat end mills in Fusion
+- #342 post: never post a tool that is not in the machine's magazines / spindles - the check is off when toolReach is not set
+- #338 post: Manual NC optional stop as the controller's pause - refused now
+- #337 post: every drilling cycle on the drill spindles T / TH - stop-boring and fine boring are refused
+- #242 Post: rapid feeds FX / FY / FZ configurable, not always 100
+- #256 Post: a 5-axis operation reorients at the parked position and can pass an axis limit
+- #249 Machine data: spindles named by ATTREZZAGGIO.SIMM (the symmetric spindle), not by MAND\_
+- #243 Post: a tool the head cannot get from its magazines hangs the controller
+- #224 tool library: the tools miss their HSK F63 cone although the bSolid tool XML names it
+- #220 worktable: tooling a setup needs no operations - the setup with the Biesse machine and post is enough
+- #218 post: programs stop before machining on the XNC engine (stops row PLC 9994, setup centre releases)
+- #203 post: tool feeds - the cut runs at F=25, the machine feed, not the tool's feedrate
+- #188 worktable: 3D table with the cup drawings, Fusion navigation, auto placement, real carriage spacing
+- #187 add-in: every Biesse XNC button has the same icon; Side holes is a needless manual step
+- #181 simulation: drill units and aggregates drill retracted (spindle stroke missing)
+- #176 simulation: gantry cover collides with the stock (DisableCollisions bodies are checked)
+- #174 simulation: machine axes do not move (Machine Builder link selects the wrong design)
+- #166 simulation: Z1 overtravel warning, axis limits not relative to the drawn pose
+- #155 simulation: the panel is not placed at the machine origin
+- #72 add-in button hidden in the Manage dropdown
