@@ -81,6 +81,13 @@ defaults:
       path: docs/PRIVACY.md
     values:
       permalink: /privacy/
+  # The add-in and post changelogs: compact, each release and its groups collapsible (_includes/footer/custom.html).
+  - scope:
+      path: _pages/changelog
+    values:
+      classes:
+        - wide
+        - changelog-page
   - scope:
       path: docs/SECURITY.md
     values:
