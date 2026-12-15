@@ -1,0 +1,12 @@
+# The beta tester terms, in one place - the source of truth. The beta page (_pages/beta.md) shows them, and the
+# tester agreement builder in the parent repo reads this very file and _includes/tester-agreement.md through the
+# external/bsFusion-public submodule, so the page and the signed PDF always agree. Prices are in EUR, excluding VAT;
+# the page adds vat_percent for the price including VAT.
+terms:
+  term_days: 30
+  fee_eur: 100
+  rate_eur_hour: 100
+  vat_percent: 25
+  take_up_days: 30
+  grace_days: 5
+  installer_days: 35
