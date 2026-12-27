@@ -57,7 +57,7 @@ Uninstalling bsFusion removes the add-in's program files. Your data stays until 
 
 ## Buying bsFusion
 
-bsFusion is sold through the Autodesk App Store. Autodesk and its payment provider (PayPal or BlueSnap) handle the purchase and the payment data under their own privacy statements. Polos AB receives from them what it needs to deliver and support the license: the buyer's name, email address, Autodesk account, the purchase or subscription and its payment status. Polos AB never receives card details.
+bsFusion is sold through the Autodesk App Store and through Polos AB's own shop at shop.polosab.com. In the Autodesk App Store, Autodesk and its payment provider handle the purchase and the payment data under their own privacy statements. In the shop, Polos AB takes the order, and the payment provider (PayPal or BlueSnap) handles the payment and the payment data under its own privacy statement. Polos AB receives from them what it needs to deliver and support the license: the buyer's name, email address, Autodesk account, the purchase or subscription and its payment status. Polos AB never receives card details.
 
 This data is used to deliver the license, to keep the subscription status, to answer support requests, to keep accounts as the law requires (bookkeeping), and to act against misuse of the license (see the [terms](/terms/)).
 

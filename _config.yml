@@ -5,6 +5,9 @@ description: Your Biesse machine inside Autodesk Fusion. Support, terms and cond
 url: https://bsfusion.docs.polosab.com
 repository: mcpolo99/bsFusion-public
 logo: /assets/images/brand/icon/icon-64.svg
+# The shop (Odoo) - the one place for buying bsFusion: the listing, subscription periods, prices, checkout and the
+# license. The site never shows its own prices or order form; pages link here through {{ site.shop_url }}.
+shop_url: &shop_url https://shop.polosab.com
 
 remote_theme: mmistakes/minimal-mistakes@4.26.2
 minimal_mistakes_skin: contrast
@@ -29,6 +32,9 @@ atom_feed:
 
 footer:
   links:
+    - label: Shop
+      icon: fas fa-fw fa-cart-shopping
+      url: *shop_url
     - label: GitHub
       icon: fab fa-fw fa-github
       url: https://github.com/mcpolo99/bsFusion-public

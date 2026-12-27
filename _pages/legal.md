@@ -3,7 +3,7 @@ title: Legal
 permalink: /legal/
 ---
 
-The legal documents for bsFusion, each on its own page. bsFusion is an independent product by Polos AB (organization number 559507-8485, Jönköping, Sweden), sold and licensed to business customers only.
+The legal documents for bsFusion, each on its own page. bsFusion is an independent product by Polos AB (organization number 559507-8485, Jönköping, Sweden), sold and licensed to business customers only, through the Autodesk App Store and our [shop]({{ site.shop_url }}).
 
 ## [Terms and conditions](/terms/)
 
@@ -11,7 +11,7 @@ The terms you accept by buying or using bsFusion - license, no redistribution, l
 
 ## [End-user license agreement](/eula/)
 
-How bsFusion is licensed: the Autodesk App Store EULA and Polos AB's own terms, and what governs a build received directly from Polos AB.
+How bsFusion is licensed: the Autodesk App Store EULA and Polos AB's own terms, and what governs a license bought in our shop.
 
 ## [Privacy policy](/privacy/)
 
