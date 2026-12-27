@@ -10,7 +10,6 @@ classes:
 {% assign support_email = site.data.legal.support_email %}
 {% assign links = site.data.legal.links %}
 {% assign law = site.data.legal.law %}
-{% assign terms = site.data.tester-terms.terms %}
 
 Test bsFusion before its public release, on your own Biesse machine. The beta is bought in our shop, with regular updates; the shop shows its billing periods and their prices.
 

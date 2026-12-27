@@ -42,11 +42,11 @@ bsFusion makes these internet requests, and no others:
 | Request | When | What is sent | To |
 |---|---|---|---|
 | Update check | Each time bsFusion starts | An anonymous request for the newest release of the public bsFusion repository. No user ID, no account, no machine data: only what any web request carries (your IP address). Times out after 5 seconds; if it fails, nothing is shown. | GitHub (api.github.com), under GitHub's privacy statement |
-| License check | **Not active yet** (see below) | Your Autodesk user ID and bsFusion's app ID | Autodesk App Store's entitlement service |
+| License check | Once at start | Your Autodesk user ID and bsFusion's app ID | Autodesk App Store's entitlement service |
 
 If a newer release exists, bsFusion shows a notice with a link to the shop. Nothing is opened until you click the link; the same goes for the repository link in the About window. After that you are on that website, under its own privacy statement.
 
-**License check.** The license check is not fully implemented. In the current version bsFusion has no App Store app ID yet, so it does not contact the entitlement service and your Autodesk user ID stays on your computer. When the check is switched on, bsFusion will send your Autodesk user ID and its app ID once at start to Autodesk's entitlement service (10-second timeout) and keep the result on your computer, so it works offline for up to 14 days. This policy will be updated, and the change announced in the changelog, before that happens.
+**License check.** Once at start, bsFusion sends your Autodesk user ID and its app ID to Autodesk's entitlement service (Autodesk App Store), with a 10-second timeout, to check your license. It keeps the result on your computer, so bsFusion works offline for up to 14 days. If you are not signed in to Autodesk, nothing is sent.
 
 bsFusion sends no usage statistics, no crash reports, no files and no machine data. Its windows load no content from the internet. Its communication with your machine controller software stays inside your computer.
 

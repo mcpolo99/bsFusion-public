@@ -42,7 +42,7 @@
 
 **Updates.** Updates are provided only while a valid subscription is active. A purchase or an expired subscription gives no right to later versions, updates or support.
 
-**Changes.** bsFusion is being developed, and its features may change, be added or be removed. Polos AB may also update these terms and conditions from time to time; the current version is always the one at https://bsfusion.docs.polosab.com/terms/, and a change that affects you is also noted in the changelog. Continuing to use bsFusion after a change means you accept the updated terms.
+**Changes.** Features may change, be added or be removed. Polos AB may also update these terms and conditions from time to time; the current version is always the one at https://bsfusion.docs.polosab.com/terms/, and a change that affects you is also noted in the changelog. Continuing to use bsFusion after a change means you accept the updated terms.
 
 **Severability.** If any of these terms is found invalid or unenforceable, the rest stay in full force, and the invalid term is read down to what is enforceable, keeping its intent as far as the law allows.
 

@@ -1,7 +1,7 @@
 {%- comment -%}
 The tester agreement, the one text: the beta page (_pages/beta.md) shows it, and the parent repo's make_agreements.py
-fills it into each tester's signable PDF. Its {{ dotted.path }} placeholders come from _data/legal.yml and
-_data/tester-terms.yml (no purchase terms: the shop holds the billing periods, prices and renewal); the page assigns them before including this file.
+fills it into each tester's signable PDF. Its {{ dotted.path }} placeholders come from _data/legal.yml
+(no terms values: the shop holds the billing periods, prices, renewal and the other terms); the page assigns them before including this file.
 {%- endcomment -%}
 ## The agreement
 
@@ -11,13 +11,13 @@ _data/tester-terms.yml (no purchase terms: the shop holds the billing periods, p
 
 **License and fee.** {{ licensor.name }} grants you a non-exclusive, non-transferable, revocable license to install and use this build, for evaluation only, on the machine it is installed on, for the term you bought in the shop, against its fee. The shop states the billing periods, their prices and renewal. The fee covers the {{ product }} add-in, its post processor and their regular updates for the term, and nothing else. All rights not granted stay with {{ licensor.name }}.
 
-**Additional work.** Anything beyond the licensed software is not included in the fee and is charged separately at {{ licensor.name }}'s standard rate of {{ terms.rate_eur_hour }} EUR per hour (excluding VAT), agreed in advance. This includes, for example, a 3D machine model made on request, work on your machine or setup, custom development, training, on-site help, and support beyond answering issues through the public support channels.
+**Additional work.** Anything beyond the licensed software is not included in the fee and is charged separately at {{ licensor.name }}'s standard additional work rate stated in the shop, agreed in advance. This includes, for example, a 3D machine model made on request, work on your machine or setup, custom development, training, on-site help, and support beyond answering issues through the public support channels.
 
 **Term and renewal.** The term is the billing period you bought in the shop, from the build date. A renewal is bought in the shop and is a new build issued by {{ licensor.name }}; a term is not extended. Fees paid are not refunded.
 
-**End on public release.** This license and the tester arrangement end on the earlier of: the end of your term, and the day {{ product }} is released publicly on the Autodesk App Store. If it is released publicly before your term ends, {{ licensor.name }} will credit the unused part of your tester fee - the whole days remaining in the term, counted as that fraction of the fee you paid - toward the released product, provided you take the released product up within {{ terms.take_up_days }} days of its release.
+**End on public release.** This license and the tester arrangement end on the earlier of: the end of your term, and the day {{ product }} is released publicly on the Autodesk App Store. If it is released publicly before your term ends, {{ licensor.name }} will credit the unused part of your tester fee - the whole days remaining in the term, counted as that fraction of the fee you paid - toward the released product, provided you take the released product up within the take-up period stated in the shop.
 
-**Expiry.** The build expires at the end of its term. On expiry you must stop using it; after that date the installed add-in stops working (it locks and becomes inert), and the installer removes itself. A short grace of {{ terms.grace_days }} days may apply after the term before the build fully stops working; this is a courtesy only - it does not extend the paid term, the fee, or your obligation to stop using the build when the term ends. You will not change your computer's clock or take any other step to extend or bypass the expiry or the grace.
+**Expiry.** The build expires at the end of its term. On expiry you must stop using it; after that date the installed add-in stops working (it locks and becomes inert), and the installer removes itself. A short grace period stated in the shop may apply after the term before the build fully stops working; this is a courtesy only - it does not extend the paid term, the fee, or your obligation to stop using the build when the term ends. You will not change your computer's clock or take any other step to extend or bypass the expiry or the grace.
 
 **Individual build.** The build you receive is identified individually to you (watermarked). You acknowledge this, and that a leaked or shared copy can be traced to you.
 
