@@ -57,7 +57,7 @@ Uninstalling bsFusion removes the add-in's program files. Your data stays until 
 
 ## Buying bsFusion
 
-bsFusion is sold through the Autodesk App Store and through Polos AB's own shop at shop.polosab.com. In the Autodesk App Store, Autodesk and its payment provider handle the purchase and the payment data under their own privacy statements. In the shop, Polos AB takes the order, and the payment provider (PayPal or BlueSnap) handles the payment and the payment data under its own privacy statement. Polos AB receives from them what it needs to deliver and support the license: the buyer's name, email address, Autodesk account, the purchase or subscription and its payment status. Polos AB never receives card details.
+bsFusion is sold through the Autodesk App Store and through Polos AB's own shop at shop.polosab.com. In the Autodesk App Store, Autodesk and its payment provider handle the purchase and the payment data under their own privacy statements. In the shop, Polos AB takes the order, and the shop's payment provider handles the payment and the payment data under its own privacy statement. Polos AB keeps what it needs to deliver and support the license: the buyer's name, email address, the purchase and its billing period, and its payment status.
 
 This data is used to deliver the license, to keep the subscription status, to answer support requests, to keep accounts as the law requires (bookkeeping), and to act against misuse of the license (see the [terms](/terms/)).
 
@@ -74,7 +74,7 @@ The website sets no cookies and uses no analytics, advertising or tracking. If y
 
 ## Third parties
 
-Polos AB shares personal data only with the services named above (Autodesk, PayPal or BlueSnap, GitHub, jsDelivr, Microsoft), each for the purpose named, and with authorities where the law requires it. Polos AB does not sell personal data and does not use it for advertising. These services are bound by their own privacy statements, which protect the data at least as well as this policy.
+Polos AB shares personal data only with the services named above (Autodesk, the shop's payment provider, GitHub, jsDelivr, Microsoft), each for the purpose named, and with authorities where the law requires it. Polos AB does not sell personal data and does not use it for advertising. These services are bound by their own privacy statements, which protect the data at least as well as this policy.
 
 ## Legal basis
 

@@ -12,14 +12,14 @@ classes:
 {% assign law = site.data.legal.law %}
 {% assign terms = site.data.tester-terms.terms %}
 
-Test bsFusion before its public release, on your own Biesse machine. The beta is a {{ terms.term_days }}-day term with regular updates, bought in our shop; the shop shows its price and its subscription periods.
+Test bsFusion before its public release, on your own Biesse machine. The beta is bought in our shop, with regular updates; the shop shows its billing periods and their prices.
 
 <p><a class="btn btn--primary" href="{{ site.shop_url }}">Buy / manage subscription</a></p>
 
 ## How it works
 
 1. Read the tester agreement below.
-2. Buy the beta term in the [shop]({{ site.shop_url }}).
+2. In the [shop]({{ site.shop_url }}), sign in and request access, then buy a billing period.
 3. Install bsFusion: the installer shows the tester agreement, and you accept it there, on behalf of your company.
 4. Sign in with your Autodesk account in bsFusion to activate your license.
 

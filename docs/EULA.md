@@ -53,7 +53,7 @@ If you provide suggestions, feedback or ideas about the Software, you grant the 
 
 ## 6. Fees and payment
 
-The Software is obtained through the Autodesk App Store or the Shop. For a purchase through the Autodesk App Store, all purchases, fees, applicable taxes and payment processing are handled by Autodesk or its payment processor in accordance with the Autodesk App Store Terms of Use, not by the Licensor directly. For a purchase through the Shop, the Licensor is the seller: the Shop states the subscription periods, fees and applicable taxes, and the payment is processed by PayPal or BlueSnap.
+The Software is obtained through the Autodesk App Store or the Shop. For a purchase through the Autodesk App Store, all purchases, fees, applicable taxes and payment processing are handled by Autodesk or its payment processor in accordance with the Autodesk App Store Terms of Use, not by the Licensor directly. For a purchase through the Shop, the Licensor is the seller: the Shop states the subscription periods, fees and applicable taxes, and the payment is processed by the Shop's payment provider.
 
 Except where required by applicable mandatory law or, for a purchase through the Autodesk App Store, by the Autodesk App Store refund policy, all fees are non-refundable. The Licensor may change the price of the Software or its license models for future purchases at any time; changes do not affect licenses already purchased for their current term. Your license continues only for so long as the applicable subscription fees are paid.
 
