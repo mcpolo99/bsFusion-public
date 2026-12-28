@@ -15,7 +15,7 @@ bsFusion keeps its own data in your user folder, `%APPDATA%\bsFusion` (you can m
 | Data | What it holds |
 |---|---|
 | Settings (`settings.json`) | Your choices and the folders bsFusion uses (including the update notice you dismissed). It also records that you accepted the terms and the report agreement: the version, the time, and your Autodesk user ID (an internal ID from Fusion, not your name or email). |
-| License state (`license.json`) | The time bsFusion first ran and the time the license was last confirmed, so it keeps working offline. No user ID. Test versions also keep the time of their last run (`tester.json`), to enforce their expiry date. |
+| License state (`license.json`) | The time bsFusion first ran and the time the license was last confirmed. No user ID. Test versions also keep the time of their last run (`tester.json`), to enforce their expiry date. |
 | Log files (`logs`) | One file per Fusion start, at most 30 kept (1 MB each); older ones are deleted. They record what bsFusion did and any errors. They can contain file paths on your computer (which can include your Windows user name), machine IDs and serial numbers, setup names and tool data. Errors only, unless you raise the log level in Settings. |
 | Machines (`machines`, `sources`, `cache`) | The machines you import from your machine backups: their tool and machine data, and the post settings you chose (`post_settings.json`). `cache` is generated and can be deleted at any time. |
 | Import logs (`imports`) | What each import brought in, kept and skipped. |
@@ -42,11 +42,8 @@ bsFusion makes these internet requests, and no others:
 | Request | When | What is sent | To |
 |---|---|---|---|
 | Update check | Each time bsFusion starts | An anonymous request for the newest release of the public bsFusion repository. No user ID, no account, no machine data: only what any web request carries (your IP address). Times out after 5 seconds; if it fails, nothing is shown. | GitHub (api.github.com), under GitHub's privacy statement |
-| License check | Once at start | Your Autodesk user ID and bsFusion's app ID | Autodesk App Store's entitlement service |
 
 If a newer release exists, bsFusion shows a notice with a link to the shop. Nothing is opened until you click the link; the same goes for the repository link in the About window. After that you are on that website, under its own privacy statement.
-
-**License check.** Once at start, bsFusion sends your Autodesk user ID and its app ID to Autodesk's entitlement service (Autodesk App Store), with a 10-second timeout, to check your license. It keeps the result on your computer, so bsFusion works offline for up to 14 days. If you are not signed in to Autodesk, nothing is sent.
 
 bsFusion sends no usage statistics, no crash reports, no files and no machine data. Its windows load no content from the internet. Its communication with your machine controller software stays inside your computer.
 

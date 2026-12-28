@@ -11,7 +11,7 @@ classes:
 {% assign links = site.data.legal.links %}
 {% assign law = site.data.legal.law %}
 
-Test bsFusion before its public release, on your own Biesse machine. The beta is bought in our shop, with regular updates; the shop shows its billing periods and their prices.
+Test bsFusion before its public release, on your own Biesse machine. The beta is bought in our shop, with regular updates.
 
 <p><a class="btn btn--primary" href="{{ site.shop_url }}">Buy / manage subscription</a></p>
 

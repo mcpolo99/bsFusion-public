@@ -9,7 +9,7 @@ fills it into each tester's signable PDF. Its {{ dotted.path }} placeholders com
 
 **Pre-release.** {{ product }} is given to you as a pre-release build for evaluation and feedback only. It is not finished, may contain errors, and is not for production use.
 
-**License and fee.** {{ licensor.name }} grants you a non-exclusive, non-transferable, revocable license to install and use this build, for evaluation only, on the machine it is installed on, for the term you bought in the shop, against its fee. The shop states the billing periods, their prices and renewal. The fee covers the {{ product }} add-in, its post processor and their regular updates for the term, and nothing else. All rights not granted stay with {{ licensor.name }}.
+**License and fee.** {{ licensor.name }} grants you a non-exclusive, non-transferable, revocable license to install and use this build, for evaluation only, on the machine it is installed on, for the term you bought in the shop, against its fee. The fee covers the {{ product }} add-in, its post processor and their regular updates for the term, and nothing else. All rights not granted stay with {{ licensor.name }}.
 
 **Additional work.** Anything beyond the licensed software is not included in the fee and is charged separately at {{ licensor.name }}'s standard additional work rate stated in the shop, agreed in advance. This includes, for example, a 3D machine model made on request, work on your machine or setup, custom development, training, on-site help, and support beyond answering issues through the public support channels.
 
