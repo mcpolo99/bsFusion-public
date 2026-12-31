@@ -12,7 +12,7 @@
 
 **Breach.** Any use against these terms, including piracy or redistribution, ends the license at once without refund. The user must then stop using bsFusion and delete all copies. Polos AB may take legal action and claim compensation for all damage and loss caused, and may report infringements to Autodesk and the authorities.
 
-**Independence.** bsFusion is developed and sold by Polos AB (organization number 559507-8485, Sandbacksgatan 2, 553 12 Jönköping, Sweden; polosab.com), an independent publisher. bsFusion is not a product of Biesse S.p.A. or any company of the Biesse Group, and is not affiliated with, authorized, endorsed, sponsored, certified or supported by them. It is also not a product of Autodesk, Inc., and is not endorsed by Autodesk beyond its listing on the Autodesk App Store.
+**Independence.** bsFusion is developed and sold by Polos AB (organization number 559507-8485, Sandbacksgatan 2, 553 12 Jönköping, Sweden; polosab.com), an independent publisher, through the Autodesk App Store and through its own shop at shop.polosab.com. bsFusion is not a product of Biesse S.p.A. or any company of the Biesse Group, and is not affiliated with, authorized, endorsed, sponsored, certified or supported by them. It is also not a product of Autodesk, Inc., and is not endorsed by Autodesk beyond its listing on the Autodesk App Store.
 
 **Trademarks.** Biesse, bSolid, bSuite, XNC, Rover and other Biesse product names are trademarks or registered trademarks of Biesse S.p.A. or its affiliates. Autodesk and Fusion are registered trademarks or trademarks of Autodesk, Inc. All other names are the property of their respective owners. These names are used only to identify the products bsFusion works with (nominative use). No logos of these companies are used.
 
@@ -42,7 +42,7 @@
 
 **Updates.** Updates are provided only while a valid subscription is active. A purchase or an expired subscription gives no right to later versions, updates or support.
 
-**Changes.** bsFusion is being developed, and its features may change, be added or be removed. Polos AB may also update these terms and conditions from time to time; the current version is always the one at https://bsfusion.docs.polosab.com/terms/, and a change that affects you is also noted in the changelog. Continuing to use bsFusion after a change means you accept the updated terms.
+**Changes.** Features may change, be added or be removed. Polos AB may also update these terms and conditions from time to time; the current version is always the one at https://bsfusion.docs.polosab.com/terms/, and a change that affects you is also noted in the changelog. Continuing to use bsFusion after a change means you accept the updated terms.
 
 **Severability.** If any of these terms is found invalid or unenforceable, the rest stay in full force, and the invalid term is read down to what is enforceable, keeping its intent as far as the law allows.
 

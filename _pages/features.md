@@ -7,9 +7,6 @@ sidebar:
 
 bsFusion brings your woodworking CNC machine into Autodesk Fusion's Manufacture workspace. It is made for Biesse machines running the XNC controller: it imports the machine, keeps your tools in step with it, places the worktable, checks the program on the controller's own engine, and posts programs the controller runs.
 
-**In development.** bsFusion is being developed, and its features and how they work may change. What is described here is the direction of the product, not a fixed specification or a promise; the current build is what decides what it does.
-{: .notice--warning}
-
 | | Feature | What it is for |
 |---|---|---|
 | [![Settings](/assets/images/brand/addin-icons/Settings.svg){: .feature-icon}](/features/settings/) | [Settings](/features/settings/) | Your machines, importing a machine, the controller engine and the post's settings |

@@ -16,10 +16,12 @@ intro:
   - excerpt: >-
       **For business customers only.** bsFusion is provided as is, without warranty or liability, with no refunds.
       By buying, downloading, installing or using it you agree to the full [terms and conditions](/terms/).
-      Read them before you buy. bsFusion will be available on the [Autodesk App Store](https://apps.autodesk.com/).
+      Read them before you buy. bsFusion is sold in our shop and will be available on the [Autodesk App Store](https://apps.autodesk.com/).
 ---
 
 {% include feature_row id="intro" type="center" %}
+
+<p style="text-align: center;"><a class="btn btn--primary btn--large" href="{{ site.shop_url }}">Buy / manage subscription</a></p>
 
 <video controls preload="metadata" playsinline style="display: block; width: 100%; max-width: 1280px; margin: 2em auto;">
   <source src="https://media.polosab.com/end-to-end.mp4" type="video/mp4">

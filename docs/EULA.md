@@ -6,7 +6,7 @@
 
 By selecting "Accept", or by installing, copying, accessing or using the Software, you accept this Agreement and agree to be bound by it. If you accept on behalf of a company or other organization, you represent that you are authorized to bind it, and "you" means that organization. If you do not accept this Agreement, any use of the Software is precluded; do not install, access or use it.
 
-The Software is distributed through the Autodesk App Store (Autodesk Design and Make Marketplace). This Agreement is the separate end user license agreement between you and the Licensor. Where it is validly accepted, it replaces in its entirety the Autodesk App Store standard End User License Agreement that would otherwise apply to the Software. These terms apply to the fullest extent permitted by applicable law.
+The Software is distributed through the Autodesk App Store (Autodesk Design and Make Marketplace) and through the Licensor's own shop at shop.polosab.com (the "Shop"). This Agreement is the separate end user license agreement between you and the Licensor. Where it is validly accepted, it replaces in its entirety the Autodesk App Store standard End User License Agreement that would otherwise apply to the Software. These terms apply to the fullest extent permitted by applicable law.
 
 ## 2. Definitions
 
@@ -53,9 +53,9 @@ If you provide suggestions, feedback or ideas about the Software, you grant the 
 
 ## 6. Fees and payment
 
-The Software is obtained through the Autodesk App Store. All purchases, fees, applicable taxes and payment processing are handled by Autodesk or its payment processor in accordance with the Autodesk App Store Terms of Use, not by the Licensor directly.
+The Software is obtained through the Autodesk App Store or the Shop. For a purchase through the Autodesk App Store, all purchases, fees, applicable taxes and payment processing are handled by Autodesk or its payment processor in accordance with the Autodesk App Store Terms of Use, not by the Licensor directly. For a purchase through the Shop, the Licensor is the seller: the Shop states the subscription periods, fees and applicable taxes, and the payment is processed by the Shop's payment provider.
 
-Except where required by applicable mandatory law or by the Autodesk App Store refund policy, all fees are non-refundable. The Licensor may change the price of the Software or its license models for future purchases at any time; changes do not affect licenses already purchased for their current term. Your license continues only for so long as the applicable subscription fees are paid.
+Except where required by applicable mandatory law or, for a purchase through the Autodesk App Store, by the Autodesk App Store refund policy, all fees are non-refundable. The Licensor may change the price of the Software or its license models for future purchases at any time; changes do not affect licenses already purchased for their current term. Your license continues only for so long as the applicable subscription fees are paid.
 
 ## 7. Term and termination
 
@@ -98,7 +98,7 @@ You shall defend, indemnify and hold harmless the Licensor and its officers, emp
 
 ## 11. Autodesk App Store
 
-The Software is distributed through the Autodesk App Store. Autodesk is not a party to this Agreement. This Agreement creates a direct relationship between you and the Licensor, independent of your relationship with Autodesk.
+The Software is distributed through the Autodesk App Store and the Shop. Autodesk is not a party to this Agreement. This Agreement creates a direct relationship between you and the Licensor, independent of your relationship with Autodesk.
 
 Autodesk is not responsible for the Software, provides no warranty for it, and has no obligation to furnish support, maintenance or any refund in respect of it. To the extent permitted by law, Autodesk and its affiliates disclaim all liability arising from your use of the Software. These terms do not override the Autodesk App Store Terms of Use, which continue to govern your use of the store platform itself.
 
